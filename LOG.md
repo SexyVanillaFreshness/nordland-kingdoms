@@ -2,6 +2,20 @@
 
 Times are UTC. Swedish winter time is UTC + 1 hour.
 
+## 2026-12-23 22:53, turn 13
+
+- 13 spearmen came home from (88|95) and 5 from (93|101). No new raid landed.
+- Raid (92|97), 7 spearmen: sent. Lands at 23:38, home at about 00:22.
+- Raid (87|99), 10 spearmen: sent. Lands at about 00:13, home at about 01:33.
+- Raid (94|96), 5 spearmen: sent. This is a test for troops. Lands at about 00:18, home at about 01:43.
+- Raids on the way: (93|101) home at about 00:05, (86|97) home at 23:39, test (93|96) home at about 00:36.
+- Queued Lumber Mill 8. Lumber is the bottleneck, and this uses the clay and iron surplus.
+- Training 5 spearmen. Total: 51.
+- Stock after orders: about 0 lumber, 243 clay, 738 iron.
+- Completed raids: 15. Total loot: 3,894. Losses: 0.
+- Next visit: 00:23.
+- Next plan: Barracks 3 (380 / 249 / 200), then Blacksmith. Swordsmen use iron. If the tests are good, send larger groups to the older rebels.
+
 ## 2026-12-23 22:12, turn 12
 
 - Test raid (93|101), 5 spearmen: loot 150 of 150, no troops there, no losses. Home at 22:51.
@@ -157,13 +171,13 @@ Times are UTC. Swedish winter time is UTC + 1 hour.
 
 | Target | Last raid | Load | Losses |
 |---|---|---|---|
-| (92\|97) | 2026-12-23 20:12 | 150 of 150, more loot is probable | 0 |
+| (92\|97) | 2026-12-23 23:38 | On the way (before: 150 of 150) | |
 | (94\|100) | 2026-12-23 21:07 | 63 of 210, empty, wait some hours | 0 |
-| (87\|99) | 2026-12-23 20:10 | 270 of 270, more loot is probable | 0 |
+| (87\|99) | 2026-12-24 00:13 | On the way (before: 270 of 270) | |
 | (88\|95) | 2026-12-23 21:07 | 390 of 390, more loot is probable | 0 |
 | (86\|97) | 2026-12-23 21:52 | 240 of 240, more loot is probable | 0 |
 | (93\|101), 194 points, distance 2.8, id 34 | 2026-12-23 23:08 | On the way (before: 150 of 150, no troops) | |
 | (93\|96), 203 points, distance 3.6, id 36 | 2026-12-23 23:24 | On the way, test | |
-| (94\|96), 193 points, distance 4.2, id 12 | Never, can have troops | | |
+| (94\|96), 193 points, distance 4.2, id 12 | 2026-12-24 00:18 | On the way, test | |
 | (95\|102), 197 points, distance 5.0, id 33 | Never, can have troops | | |
 | (97\|96), 193 points, distance 6.7, id 8 | Never, can have troops | | |
