@@ -2,6 +2,20 @@
 
 Times are UTC. Swedish winter time is UTC + 1 hour.
 
+## 2026-12-23 16:25, turn 6
+
+- Raid (92|97), 10 spearmen: loot 100 / 100 / 100, load 300 of 300, no losses. Home.
+- Raid (92|97), 13 spearmen: sent. Lands at 17:10, home at about 17:54.
+- Raid (94|100), 12 spearmen: on the way. Lands at 16:36, home at about 17:39.
+- Queued Farm 2 (303 food).
+- Lumber Mill 6 raised lumber from 230 to 260 per hour.
+- Training 6 spearmen. Total: 31.
+- Stock after orders: about 11 lumber, 133 clay, 248 iron.
+- Completed raids: 5. Total loot: 1,170. Losses: 0.
+- Priority: a spearman costs 80 and can bring about 20 per hour from the nearest target. It pays for itself in about 4 hours, while loads stay full. A mine level needs much longer.
+- Next visit: 17:55, when both groups are home.
+- Next plan: divide 31 spearmen between (92|97), (94|100) and (87|99). Train more spearmen.
+
 ## 2026-12-23 15:33, turn 5
 
 - 8 spearmen came home from (87|99) with 240 loot.
@@ -62,7 +76,7 @@ Times are UTC. Swedish winter time is UTC + 1 hour.
 
 | Target | Last raid | Load | Losses |
 |---|---|---|---|
-| (92\|97) | 2026-12-23 15:39 | On the way (before: 240 of 240) | |
+| (92\|97) | 2026-12-23 17:10 | On the way (before: 300 of 300) | |
 | (94\|100) | 2026-12-23 16:36 | On the way (before: 240 of 240) | |
 | (87\|99) | 2026-12-23 14:11 | 240 of 240, more loot is probable | 0 |
 | (88\|95) | Never | | |
