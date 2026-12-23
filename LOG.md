@@ -2,6 +2,19 @@
 
 Times are UTC. Swedish winter time is UTC + 1 hour.
 
+## 2026-12-23 15:33, turn 5
+
+- 8 spearmen came home from (87|99) with 240 loot.
+- Raid (94|100), 12 spearmen: sent. Lands at 16:36, home at about 17:39.
+- Raid (92|97), 10 spearmen: on the way. Lands at 15:39, home at about 16:23.
+- Queued Lumber Mill 6. Lumber is the bottleneck, and iron is in surplus.
+- Clay Pit 4 to 5 raised production from 170 to 230 per hour. Level 5 is the big step.
+- Training 3 spearmen. Total: 25.
+- Stock after orders: about 12 lumber, 76 clay, 179 iron.
+- Completed raids: 4. Total loot: 870. Losses: 0.
+- Next visit: 16:24.
+- Next plan: 13 spearmen to (92|97). Farm 2, because food is at 34 free. Iron Mine to level 5.
+
 ## 2026-12-23 14:54, turn 4
 
 - Raid (92|97), 8 spearmen: loot 80 / 80 / 80, load 240 of 240, no losses. Home.
@@ -50,7 +63,7 @@ Times are UTC. Swedish winter time is UTC + 1 hour.
 | Target | Last raid | Load | Losses |
 |---|---|---|---|
 | (92\|97) | 2026-12-23 15:39 | On the way (before: 240 of 240) | |
-| (94\|100) | 2026-12-23 11:44 | 240 of 240, more loot is probable | 0 |
+| (94\|100) | 2026-12-23 16:36 | On the way (before: 240 of 240) | |
 | (87\|99) | 2026-12-23 14:11 | 240 of 240, more loot is probable | 0 |
 | (88\|95) | Never | | |
 | (86\|97) | Never | | |
