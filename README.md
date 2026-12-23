@@ -124,7 +124,7 @@ Next visit = the earliest of these times:
 
 ## 11. Still to measure in NK
 
-- Unit stats, unit speed for each field, and carry capacity
+- Cavalry, siege and noble stats
 - Stable level that opens light cavalry
 - Morale formula and luck range
 - Loyalty loss and recovery
@@ -170,6 +170,15 @@ Next visit = the earliest of these times:
 | Swordsman | Blacksmith 1 | Not shown yet |
 | Axeman | Blacksmith 5, Barracks 5, research | Not shown yet |
 | Spy | HQ 10, Barracks 5 | Not shown yet |
+
+| Unit | Speed (min per field) | Attack | Defense | Carry |
+|---|---|---|---|---|
+| Spearman | 20 | 5 | 20 | 30 |
+| Swordsman | 25 | 15 | 30 | 20 |
+| Axeman | 21.7 | 30 | 5 | 15 |
+| Spy | 10 | 1 | 1 | 0 |
+
+The spearman is the best early raid unit: highest carry and lowest cost.
 
 Other units: light cavalry, heavy cavalry, ram, trebuchet, noble.
 
