@@ -2,6 +2,20 @@
 
 Times are UTC. Swedish winter time is UTC + 1 hour.
 
+## 2026-12-23 18:50, turn 8 (requested by the account owner)
+
+- Raid (92|97), 16 spearmen: loot 160 / 160 / 160, load 480 of 480, no losses. Home at 19:25.
+- Raid (87|99), 9 spearmen: sent. Lands at 20:10, home at about 21:30.
+- Raid (94|100), 15 spearmen: on the way. Lands at 18:59, home at about 20:02.
+- Iron Mine is level 5: 230 iron per hour.
+- Queued HQ 2. HQ uses the clay and iron surplus.
+- Training 2 spearmen. Total: 42.
+- Stock after orders: about 16 lumber, 248 clay, 438 iron.
+- Completed raids: 8. Total loot: 2,400. Losses: 0.
+- New game page: /game/rally_point/farming. It lists each target with its last load, and has two army templates for one-click raids. The templates are not set.
+- Next visit: 19:26.
+- Next plan: 18 spearmen to (92|97) if its load stays full, or part of them to (86|97) and (88|95). HQ 3. Train spearmen.
+
 ## 2026-12-23 17:56, turn 7
 
 - Raid (92|97), 13 spearmen: loot 130 / 130 / 130, load 390 of 390, no losses. Home.
@@ -89,8 +103,8 @@ Times are UTC. Swedish winter time is UTC + 1 hour.
 
 | Target | Last raid | Load | Losses |
 |---|---|---|---|
-| (92\|97) | 2026-12-23 18:41 | On the way (before: 390 of 390) | |
+| (92\|97) | 2026-12-23 18:41 | 480 of 480, more loot is probable | 0 |
 | (94\|100) | 2026-12-23 18:59 | On the way (before: 360 of 360) | |
-| (87\|99) | 2026-12-23 14:11 | 240 of 240, more loot is probable | 0 |
+| (87\|99) | 2026-12-23 20:10 | On the way (before: 240 of 240) | |
 | (88\|95) | Never | | |
 | (86\|97) | Never | | |
