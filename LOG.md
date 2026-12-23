@@ -2,6 +2,19 @@
 
 Times are UTC. Swedish winter time is UTC + 1 hour.
 
+## 2026-12-23 20:04, turn 10
+
+- 15 spearmen came home from (94|100) with 231 loot.
+- Raid (86|97), 8 spearmen: sent, first raid there. Lands at 21:52, home at about 23:39.
+- Raid (94|100), 7 spearmen: sent. Lands at 21:07, home at about 22:10.
+- Raids on the way: (87|99) home at about 21:30, (92|97) home at about 20:56, (88|95) home at about 22:47.
+- Queued HQ 4. Lumber Mill 7 gives 292 lumber per hour.
+- Stock after orders: about 49 lumber, 231 clay, 513 iron.
+- Found 5 more rebel villages with 193 to 203 points. See the target table. They can have troops, because they are older. Not raided yet.
+- Completed raids: 9. Total loot: 2,631. Losses: 0. Spearmen: 42.
+- Next visit: 20:57.
+- Next plan: test (93|101) with 5 spearmen. If there are no troops, train more spearmen for the new targets. HQ 5, then Barracks 2.
+
 ## 2026-12-23 19:27, turn 9
 
 - Raid (94|100), 15 spearmen: loot 231 of 450, no losses. Home at 20:02. This target is now empty.
@@ -118,7 +131,12 @@ Times are UTC. Swedish winter time is UTC + 1 hour.
 | Target | Last raid | Load | Losses |
 |---|---|---|---|
 | (92\|97) | 2026-12-23 20:12 | On the way (before: 480 of 480) | |
-| (94\|100) | 2026-12-23 18:59 | 231 of 450, empty | 0 |
+| (94\|100) | 2026-12-23 21:07 | On the way (before: 231 of 450) | |
 | (87\|99) | 2026-12-23 20:10 | On the way (before: 240 of 240) | |
 | (88\|95) | 2026-12-23 21:07 | On the way | |
-| (86\|97) | Never | | |
+| (86\|97) | 2026-12-23 21:52 | On the way | |
+| (93\|101), 194 points, distance 2.8, id 34 | Never, can have troops | | |
+| (93\|96), 203 points, distance 3.6, id 36 | Never, can have troops | | |
+| (94\|96), 193 points, distance 4.2, id 12 | Never, can have troops | | |
+| (95\|102), 197 points, distance 5.0, id 33 | Never, can have troops | | |
+| (97\|96), 193 points, distance 6.7, id 8 | Never, can have troops | | |
