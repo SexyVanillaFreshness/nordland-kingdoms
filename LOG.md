@@ -2,6 +2,17 @@
 
 Times are UTC. Swedish winter time is UTC + 1 hour.
 
+## 2026-12-23 13:23, turn 3
+
+- 5 spearmen came home from (92|97) with 150 loot.
+- Raid (92|97), 8 spearmen: sent. Lands at 14:07, home at about 14:52. This raid also tests how much loot is left.
+- Queued Clay Pit 4.
+- Training 2 spearmen. Total: 18.
+- Stock after orders: about 13 lumber, 71 clay, 218 iron.
+- Production per hour: 230 lumber, 152 clay (before Clay Pit 4), 134 iron.
+- Next visit: 14:53. The other 8 spearmen come home from (87|99) at about 15:31.
+- Next plan: raid (94|100). Upgrade Iron Mine 3 and Clay Pit 5. Train spearmen.
+
 ## 2026-12-23 12:51, turn 2
 
 - Raid (92|97), 5 spearmen: loot 50 / 50 / 50, load 150 of 150, no losses. Home at 13:16.
@@ -26,7 +37,7 @@ Times are UTC. Swedish winter time is UTC + 1 hour.
 
 | Target | Last raid | Load | Losses |
 |---|---|---|---|
-| (92\|97) | 2026-12-23 12:31 | 150 of 150, more loot is probable | 0 |
+| (92\|97) | 2026-12-23 14:07 | On the way (before: 150 of 150) | |
 | (94\|100) | 2026-12-23 11:44 | 240 of 240, more loot is probable | 0 |
 | (87\|99) | 2026-12-23 14:11 | On the way | |
 | (88\|95) | Never | | |
