@@ -2,6 +2,18 @@
 
 Times are UTC. Swedish winter time is UTC + 1 hour.
 
+## 2026-12-23 20:58, turn 11
+
+- Raid (92|97), 5 spearmen: loot 150 of 150, no losses. Home.
+- Raid (87|99), 9 spearmen: loot 270 of 270, no losses. Home at 21:30.
+- Raid (93|101), 5 spearmen: sent. This is a test for troops. Lands at 21:54, home at about 22:51.
+- Raids on the way: (94|100) home at about 22:10, (88|95) home at about 22:47, (86|97) home at about 23:39.
+- Queued HQ 5 and Warehouse 2 (1,280). Iron was near the storage limit.
+- Stock after orders: about 27 lumber, 194 clay, 558 iron.
+- Completed raids: 11. Total loot: 3,051. Losses: 0. Spearmen: 42.
+- Next visit: 22:11.
+- Next plan: read the test report. If (93|101) has no troops, train spearmen and raid the other older rebels. Barracks 2. Send 9 spearmen to (87|99) or (93|101) and 7 to (92|97).
+
 ## 2026-12-23 20:04, turn 10
 
 - 15 spearmen came home from (94|100) with 231 loot.
@@ -130,12 +142,12 @@ Times are UTC. Swedish winter time is UTC + 1 hour.
 
 | Target | Last raid | Load | Losses |
 |---|---|---|---|
-| (92\|97) | 2026-12-23 20:12 | On the way (before: 480 of 480) | |
+| (92\|97) | 2026-12-23 20:12 | 150 of 150, more loot is probable | 0 |
 | (94\|100) | 2026-12-23 21:07 | On the way (before: 231 of 450) | |
-| (87\|99) | 2026-12-23 20:10 | On the way (before: 240 of 240) | |
+| (87\|99) | 2026-12-23 20:10 | 270 of 270, more loot is probable | 0 |
 | (88\|95) | 2026-12-23 21:07 | On the way | |
 | (86\|97) | 2026-12-23 21:52 | On the way | |
-| (93\|101), 194 points, distance 2.8, id 34 | Never, can have troops | | |
+| (93\|101), 194 points, distance 2.8, id 34 | 2026-12-23 21:54 | On the way, test | |
 | (93\|96), 203 points, distance 3.6, id 36 | Never, can have troops | | |
 | (94\|96), 193 points, distance 4.2, id 12 | Never, can have troops | | |
 | (95\|102), 197 points, distance 5.0, id 33 | Never, can have troops | | |
