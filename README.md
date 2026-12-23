@@ -2,17 +2,11 @@
 
 Status: 2026-12-23. Section 12 has real NK data. All other numbers come from Tribal Wars (TW). Nordland Kingdoms (NK) is inspired by TW, but it is a different game in beta. Do not trust a number until it is checked in NK.
 
-## 1. Automation status: NOT APPROVED
+## 1. Automation status: APPROVED
 
-- NK shows no bot policy (checked 2026-12-23: home, sign-in, register, World rules, Changelog). No rule permits it and no rule forbids it.
-- Many games of this type forbid bots.
-- Do not run scheduled play until the in-game rules or the developer permit it.
-- Record the answer here, with date and source.
-
-| Question | Answer | Source | Date |
-|---|---|---|---|
-| Can an AI assistant do actions in my account? | Open | | |
-| Can an AI assistant read my account on a schedule, with no actions? | Open | | |
+- The account owner asked the NK developer about this use case. The developer said yes. Reported by the account owner on 2026-12-23.
+- The World rules page has no bot policy (checked 2026-12-23).
+- If the developer changes the answer, stop scheduled play.
 
 ## 2. Core loop
 
