@@ -1,11 +1,10 @@
 # Nordland Kingdoms playbook
 
-Status: 2026-12-23. The numbers come from Tribal Wars (TW). Nordland Kingdoms (NK) is inspired by TW, but it is a different game in beta. Do not trust a number until it is checked in NK.
+Status: 2026-12-23. Section 12 has real NK data. All other numbers come from Tribal Wars (TW). Nordland Kingdoms (NK) is inspired by TW, but it is a different game in beta. Do not trust a number until it is checked in NK.
 
 ## 1. Automation status: NOT APPROVED
 
-- The public NK pages show no rules and no bot policy (checked 2026-12-23: home, sign-in, register).
-- The in-game pages are not checked.
+- NK shows no bot policy (checked 2026-12-23: home, sign-in, register, World rules, Changelog). No rule permits it and no rule forbids it.
 - Many games of this type forbid bots.
 - Do not run scheduled play until the in-game rules or the developer permit it.
 - Record the answer here, with date and source.
@@ -55,7 +54,7 @@ What the table tells us:
 2. Raise wood, clay and iron some levels.
 3. Build the barracks. Train spears.
 4. Send spears to the nearest barbarian villages. Add 5 to 10 axes as escort when axes are available.
-5. Go for light cavalry: HQ 10, Barracks 5, Smithy 5, Stables 3.
+5. Go for light cavalry. TW: HQ 10, Barracks 5, Smithy 5, Stables 3. NK is different: see section 12.
 6. Then put stable time into light cavalry. Build the warehouse and farm only when they block you.
 7. Keep the troop queue full at all times. An empty queue is lost growth.
 
@@ -129,22 +128,94 @@ Next visit = the earliest of these times:
 4. The farming troops are home.
 5. An enemy attack lands (visit before this time).
 
-## 11. Values to measure in NK
+## 11. Still to measure in NK
 
-| Item | NK value |
+- Unit stats, unit speed for each field, and carry capacity
+- Stable level that opens light cavalry
+- Morale formula and luck range
+- Loyalty loss and recovery
+- Number of build queue slots
+- Whether rebels grow
+
+## 12. NK data (read from the game, 2026-12-23)
+
+### World
+
+| Item | Value |
 |---|---|
-| World speed and unit speed | |
-| Unit names and stats | |
-| Building requirements for the fast raid unit | |
-| Warehouse capacity by level | |
-| Production by level | |
-| Beginner protection time | |
-| Luck range, morale, night bonus | |
-| Loyalty loss and recovery | |
-| Simulator available | |
+| Speed / unit speed | x2 / x1 |
+| Beginner protection | 5 days |
+| Mine bonus, new village | x2 to day 3, x1.5 to day 5, x1.25 to day 10 |
+| Rebels near a new village | Recruit no troops until the village is 10 days old |
+| Raid on rebels | Does not end protection |
+| Attack on a player | Ends protection. Mine bonus drops to x1.25 |
+| Night watch | 23:00 to 08:00 UTC (00:00 to 09:00 Swedish winter time). Defenders x1.5. Rebels do not get it |
+| Morale | On |
+| Fake limit | 1% of the attacker's points |
+| Seasons | About 7 days each. Winter marches 10 to 30% longer. Summer marches 5 to 15% shorter |
+| Army recall | Within 5 minutes |
+| Every fifth mine level | A bigger step up |
+| Win condition | None |
+| Players | 8 |
+
+### Building requirements
+
+| Building | Needs |
+|---|---|
+| Blacksmith | HQ 5, Barracks 3 |
+| Marketplace, Wall | HQ 5 |
+| Workshop | HQ 10, Blacksmith 10 |
+| Stable | HQ 10, Barracks 5, Blacksmith 10 |
+| Manor | HQ 25, Blacksmith 20 |
+
+### Units
+
+| Unit | Needs | Cost (lumber, clay, iron, food) |
+|---|---|---|
+| Spearman | Barracks 1 | 40, 25, 15, 1 |
+| Swordsman | Blacksmith 1 | Not shown yet |
+| Axeman | Blacksmith 5, Barracks 5, research | Not shown yet |
+| Spy | HQ 10, Barracks 5 | Not shown yet |
+
+Other units: light cavalry, heavy cavalry, ram, trebuchet, noble.
+
+### Capacity
+
+- Warehouse: level 1 = 1,080, level 2 = 1,280
+- Farm: level 1 = 100, level 2 = 303
+- Clay pit, before the bonus: level 1 = 60/h, level 2 = 67/h
+
+### Rebel targets from (91|99)
+
+| Target | Distance (fields) |
+|---|---|
+| (92\|97) | 2.2 |
+| (94\|100) | 3.2 |
+| (87\|99) | 4.0 |
+| (88\|95) | 5.0 |
+| (86\|97) | 5.4 |
+
+### Key dates, if the village started with its protection
+
+| Event | UTC |
+|---|---|
+| Mine bonus x2 ends | 2026-12-26, about 10:27 |
+| Protection ends | 2026-12-28, about 10:27 |
+| Mine bonus ends, rebels can recruit | 2027-01-02, about 10:27 |
+
+### NK start plan
+
+1. Train spears and raid all five rebels until 2027-01-02. They have no new troops until then.
+2. Raise lumber, clay and iron to level 5 while the mine bonus is high.
+3. Raise the farm to level 2 before food blocks the spears.
+4. HQ 5 and Barracks 3, then Blacksmith and Wall.
+5. Have defense and a wall ready before 2026-12-28.
+6. HQ 10, Barracks 5, Blacksmith 10, then Stable.
+7. Do not attack a player during protection.
 
 ## Sources
 
+- NK data: in-game pages World rules, Changelog, Headquarters, Barracks, Warehouse, Farm, Clay Pit, Map
 - Units: https://support.innogames.com/kb/TribalWars/en_DK/1185
 - Loyalty: https://support.innogames.com/kb/TribalWars/en_DK/1204 and /1203
 - Morale: https://support.innogames.com/kb/TribalWars/en_DK/1194
