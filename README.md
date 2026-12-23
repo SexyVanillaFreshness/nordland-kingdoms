@@ -216,6 +216,43 @@ Other units: light cavalry, heavy cavalry, ram, trebuchet, noble.
 6. HQ 10, Barracks 5, Blacksmith 10, then Stable.
 7. Do not attack a player during protection.
 
+## 13. Progression plan (research 2026-12-23)
+
+The guides are for TW and are mostly old player opinions. The payback times use NK numbers.
+
+### Payback time
+
+| Investment | Cost | Gain per hour | Payback |
+|---|---|---|---|
+| Spearman on (92\|97), full loads | 80 | 20 | 4 h |
+| Spearman on (87\|99), full loads | 80 | 11 | 7 h |
+| Clay Pit 4 to 5 | 381 | 60 | 6 h |
+| Lumber Mill 5 to 6 | 459 | 30 | 15 h |
+
+The mine gains include the x2 start bonus. They fall when the bonus falls. A level that is a multiple of 5 is much better than the others.
+
+### Phases
+
+| Phase | Goal | Move on when |
+|---|---|---|
+| 1. Spear raids | 40 to 120 spearmen, iron mine to level 5, barracks never idle | Loads are not full on all five rebels |
+| 2. Before protection ends (2026-12-28) | HQ 5, Barracks 3, Blacksmith, Wall, swordsmen | Wall and defenders are ready |
+| 3. Mines | Mines to 10, because each fifth level is a big step | Troop queue stays full |
+| 4. Cavalry | HQ 10, Barracks 5, Blacksmith 10, Stable | Light cavalry replaces spearmen as raiders |
+| 5. Expansion | Full offense, HQ 25, Blacksmith 20, Manor, first noble | |
+
+### Rules
+
+- Raid the nearest target while its loads are full. Go farther only when loads drop.
+- Send larger groups if a target causes losses.
+- Do not delay troops for a mine upgrade. Use the resources that remain.
+- Upgrade the warehouse only when a resource comes near its limit.
+- Do not build the hiding place now. Protection does the same work.
+- Build the wall shortly before protection ends, not now.
+- Raise iron before the cavalry phase. TW cavalry uses much iron.
+- Watch neighbors for no growth. An inactive player can become a target after protection, if the account owner approves.
+- Do not take a second village before both villages can be defended.
+
 ## Sources
 
 - NK data: in-game pages World rules, Changelog, Headquarters, Barracks, Warehouse, Farm, Clay Pit, Map
@@ -228,3 +265,7 @@ Other units: light cavalry, heavy cavalry, ram, trebuchet, noble.
 - Start guide (Karmalot, player opinion, old): https://tribalwarshintsandtips.blogspot.com/2011/02/guide-by-karmalot.html
 - Village types (player opinion): https://tw-pocket-bible.pages.dev/
 - Timing: https://tribalwarsspeed.yolasite.com/timing.php
+- Start guide (StayingActive): https://theroadtotribalwars.blogspot.com/2011/02/startup-guide-by-stayingactive.html
+- Start guide (lardingd): https://theroadtotribalwars.blogspot.com/2011/02/guide-to-tribalwars-by-lardingd.html
+- Start guide (The United Legion): https://theunitedlegion.blogspot.com/
+- Second village: https://support.innogames.com/kb/TribalWars2/en_DK/1534
