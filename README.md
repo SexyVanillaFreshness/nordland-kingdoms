@@ -233,7 +233,7 @@ The mine gains include the x2 start bonus. They fall when the bonus falls. A lev
 
 ### Limit of the rebels (measured 2026-12-23)
 
-A rebel with 82 points produces at most about 97 loot per hour. After its first stock is gone, this many spearmen carry all of it: distance 2.2 = 5, 3.2 = 7, 4.0 = 9, 5.0 = 11, 5.4 = 12. That is 44 in total. More spearmen pay only if there are more targets. Use the resources for buildings instead.
+An empty rebel with 82 points makes only about 30 loot per hour (63 in 128 minutes at (94|100)). Most of the loot is the stock from before the first raid. So: empty the first stock of each rebel, then return only after some hours. Rebels with about 195 points can make more; this is not measured yet. (93|101) had no troops.
 
 ### Phases
 

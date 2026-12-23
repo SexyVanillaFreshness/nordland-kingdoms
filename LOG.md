@@ -2,6 +2,21 @@
 
 Times are UTC. Swedish winter time is UTC + 1 hour.
 
+## 2026-12-23 22:12, turn 12
+
+- Test raid (93|101), 5 spearmen: loot 150 of 150, no troops there, no losses. Home at 22:51.
+- Raid (88|95), 13 spearmen: loot 390 of 390, no losses. Home at 22:47.
+- Raid (86|97), 8 spearmen: loot 240 of 240, no losses. Home at 23:39.
+- Raid (94|100), 7 spearmen: loot 63 of 210, no losses. Home. This target made only about 30 loot per hour.
+- Raid (93|101), 11 spearmen: sent. Lands at 23:08, home at about 00:05.
+- Raid (93|96), 5 spearmen: sent. This is a test for troops. Lands at 23:24, home at about 00:36.
+- Queued Barracks 2.
+- Training 4 spearmen. Total: 46.
+- Stock after orders: about 14 lumber, 276 clay, 721 iron.
+- Completed raids: 15. Total loot: 3,894. Losses: 0.
+- Next visit: 22:52.
+- Next plan: 13 spearmen to (88|95) or (94|96), 5 to (92|97). Use iron, because it is in surplus. Barracks 3.
+
 ## 2026-12-23 20:58, turn 11
 
 - Raid (92|97), 5 spearmen: loot 150 of 150, no losses. Home.
@@ -143,12 +158,12 @@ Times are UTC. Swedish winter time is UTC + 1 hour.
 | Target | Last raid | Load | Losses |
 |---|---|---|---|
 | (92\|97) | 2026-12-23 20:12 | 150 of 150, more loot is probable | 0 |
-| (94\|100) | 2026-12-23 21:07 | On the way (before: 231 of 450) | |
+| (94\|100) | 2026-12-23 21:07 | 63 of 210, empty, wait some hours | 0 |
 | (87\|99) | 2026-12-23 20:10 | 270 of 270, more loot is probable | 0 |
-| (88\|95) | 2026-12-23 21:07 | On the way | |
-| (86\|97) | 2026-12-23 21:52 | On the way | |
-| (93\|101), 194 points, distance 2.8, id 34 | 2026-12-23 21:54 | On the way, test | |
-| (93\|96), 203 points, distance 3.6, id 36 | Never, can have troops | | |
+| (88\|95) | 2026-12-23 21:07 | 390 of 390, more loot is probable | 0 |
+| (86\|97) | 2026-12-23 21:52 | 240 of 240, more loot is probable | 0 |
+| (93\|101), 194 points, distance 2.8, id 34 | 2026-12-23 23:08 | On the way (before: 150 of 150, no troops) | |
+| (93\|96), 203 points, distance 3.6, id 36 | 2026-12-23 23:24 | On the way, test | |
 | (94\|96), 193 points, distance 4.2, id 12 | Never, can have troops | | |
 | (95\|102), 197 points, distance 5.0, id 33 | Never, can have troops | | |
 | (97\|96), 193 points, distance 6.7, id 8 | Never, can have troops | | |
