@@ -2,6 +2,20 @@
 
 Times are UTC. Swedish winter time is UTC + 1 hour.
 
+## 2026-12-23 19:27, turn 9
+
+- Raid (94|100), 15 spearmen: loot 231 of 450, no losses. Home at 20:02. This target is now empty.
+- (94|100) produces at most about 97 loot per hour (231 in 143 minutes).
+- Raid (92|97), 5 spearmen: sent. Lands at 20:12, home at about 20:56.
+- Raid (88|95), 13 spearmen: sent, first raid there. Lands at 21:07, home at about 22:47.
+- Raid (87|99), 9 spearmen: on the way. Lands at 20:10, home at about 21:30.
+- Queued HQ 3 and Lumber Mill 7.
+- No new spearmen. About 44 spearmen can carry all that five rebels produce. Total: 42.
+- Stock after orders: about 1 lumber, 194 clay, 426 iron.
+- Completed raids: 9. Total loot: 2,631. Losses: 0.
+- Next visit: 20:03.
+- Next plan: 15 spearmen to (86|97), first raid there. HQ 4, then Barracks 2 and 3. Look for more rebels on the map.
+
 ## 2026-12-23 18:50, turn 8 (requested by the account owner)
 
 - Raid (92|97), 16 spearmen: loot 160 / 160 / 160, load 480 of 480, no losses. Home at 19:25.
@@ -103,8 +117,8 @@ Times are UTC. Swedish winter time is UTC + 1 hour.
 
 | Target | Last raid | Load | Losses |
 |---|---|---|---|
-| (92\|97) | 2026-12-23 18:41 | 480 of 480, more loot is probable | 0 |
-| (94\|100) | 2026-12-23 18:59 | On the way (before: 360 of 360) | |
+| (92\|97) | 2026-12-23 20:12 | On the way (before: 480 of 480) | |
+| (94\|100) | 2026-12-23 18:59 | 231 of 450, empty | 0 |
 | (87\|99) | 2026-12-23 20:10 | On the way (before: 240 of 240) | |
-| (88\|95) | Never | | |
+| (88\|95) | 2026-12-23 21:07 | On the way | |
 | (86\|97) | Never | | |

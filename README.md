@@ -231,6 +231,10 @@ The guides are for TW and are mostly old player opinions. The payback times use 
 
 The mine gains include the x2 start bonus. They fall when the bonus falls. A level that is a multiple of 5 is much better than the others.
 
+### Limit of the rebels (measured 2026-12-23)
+
+A rebel with 82 points produces at most about 97 loot per hour. After its first stock is gone, this many spearmen carry all of it: distance 2.2 = 5, 3.2 = 7, 4.0 = 9, 5.0 = 11, 5.4 = 12. That is 44 in total. More spearmen pay only if there are more targets. Use the resources for buildings instead.
+
 ### Phases
 
 | Phase | Goal | Move on when |
