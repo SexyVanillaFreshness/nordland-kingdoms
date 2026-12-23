@@ -2,6 +2,19 @@
 
 Times are UTC. Swedish winter time is UTC + 1 hour.
 
+## 2026-12-23 17:56, turn 7
+
+- Raid (92|97), 13 spearmen: loot 130 / 130 / 130, load 390 of 390, no losses. Home.
+- Raid (94|100), 12 spearmen: loot 120 / 120 / 120, load 360 of 360, no losses. Home.
+- Raid (92|97), 16 spearmen: sent. Lands at 18:41, home at about 19:25.
+- Raid (94|100), 15 spearmen: sent. Lands at 18:59, home at about 20:02.
+- Queued Iron Mine 4 and 5.
+- Training 9 spearmen, ready at 18:05. Total: 40.
+- Stock after orders: about 4 lumber, 216 clay, 358 iron.
+- Completed raids: 7. Total loot: 1,920. Losses: 0.
+- Next visit: 19:26.
+- Next plan: 9 new spearmen to (87|99), 16 back to (92|97) if the load was full. Start HQ and Barracks, because clay and iron are in surplus.
+
 ## 2026-12-23 16:25, turn 6
 
 - Raid (92|97), 10 spearmen: loot 100 / 100 / 100, load 300 of 300, no losses. Home.
@@ -76,8 +89,8 @@ Times are UTC. Swedish winter time is UTC + 1 hour.
 
 | Target | Last raid | Load | Losses |
 |---|---|---|---|
-| (92\|97) | 2026-12-23 17:10 | On the way (before: 300 of 300) | |
-| (94\|100) | 2026-12-23 16:36 | On the way (before: 240 of 240) | |
+| (92\|97) | 2026-12-23 18:41 | On the way (before: 390 of 390) | |
+| (94\|100) | 2026-12-23 18:59 | On the way (before: 360 of 360) | |
 | (87\|99) | 2026-12-23 14:11 | 240 of 240, more loot is probable | 0 |
 | (88\|95) | Never | | |
 | (86\|97) | Never | | |
