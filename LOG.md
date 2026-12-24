@@ -2,6 +2,25 @@
 
 Times are UTC. Swedish winter time is UTC + 1 hour.
 
+## 2026-12-24 13:04, turn 24
+
+- Four raids landed, no losses: (88|95) 300 of 300, (97|96) 190 of 270, (92|97) 150 of 150, (94|100) 150 of 150.
+- (97|96) is empty now. Wait some hours.
+- Raid (93|101), 10 spearmen: sent. Home at about 14:57.
+- Raid (95|102), 13 spearmen: sent. Home at about 16:24.
+- Raid (86|97), 7 spearmen: sent. Home at about 16:40.
+- Troops on the way home: (92|97) 5 at 13:22, (94|100) 5 at 13:59, (88|95) 10 at 14:09, (97|96) 9 at 15:18.
+- Raids on the way: (93|96) home at about 14:15, (87|99) at about 14:32, (94|96) at about 14:42.
+- Queued Barracks 4, Blacksmith 2 and Wall 2. Warehouse 5 holds 2,560.
+- Training 2 swordsmen. Total: 90 spearmen, 4 swordsmen.
+- Completed raids: 52. Total loot: 13,326. Losses: 0.
+- Leaderboard:
+  - Owner: rank 7 of 10, 250 points (+12 since turn 23).
+  - Rank 6: Jonathan Linden, 255 points. Gap 5 (was 17).
+  - Leader: Ned Stark, 1,983 points. Gap 1,733 (was 1,745).
+- Next visit: 14:16. About 32 spearmen are home then.
+- Next plan: Barracks 5, Blacksmith 3. Iron is in surplus, lumber is the bottleneck.
+
 ## 2026-12-24 11:52, turn 23
 
 - Three raids landed. All loads were full, no losses: (95|102) 420, (93|101) 300, (86|97) 180.
@@ -343,13 +362,13 @@ Times are UTC. Swedish winter time is UTC + 1 hour.
 
 | Target | Last raid | Load | Losses |
 |---|---|---|---|
-| (92\|97) | 2026-12-24 12:37 | On the way (before: 150 of 150) | |
-| (94\|100) | 2026-12-24 12:56 | On the way (before: 150 of 150) | |
+| (92\|97) | 2026-12-24 12:37 | 150 of 150 | 0 |
+| (94\|100) | 2026-12-24 12:56 | 150 of 150 | 0 |
 | (87\|99) | 2026-12-24 13:12 | On the way (before: 270 of 270) | |
-| (88\|95) | 2026-12-24 12:29 | On the way (before: 240 of 240) | |
-| (86\|97) | 2026-12-24 11:14 | 180 of 180, more loot is probable | 0 |
-| (93\|101), 194 points, distance 2.8, id 34 | 2026-12-24 11:46 | 300 of 300, no troops, more loot is probable | 0 |
+| (88\|95) | 2026-12-24 12:29 | 300 of 300, more loot is probable | 0 |
+| (86\|97) | 2026-12-24 14:52 | On the way (before: 180 of 180) | |
+| (93\|101), 194 points, distance 2.8, id 34 | 2026-12-24 14:01 | On the way (before: 300 of 300, no troops) | |
 | (93\|96), 203 points, distance 3.6, id 36 | 2026-12-24 13:04 | On the way (before: 300 of 300, no troops) | |
 | (94\|96), 193 points, distance 4.2, id 12 | 2026-12-24 13:17 | On the way (before: 240 of 240, no troops) | |
-| (95\|102), 197 points, distance 5.0, id 33 | 2026-12-24 11:06 | 420 of 420, no troops, more loot is probable | 0 |
-| (97\|96), 193 points, distance 6.7, id 8 | 2026-12-24 13:04 | On the way (before: 180 of 180, no troops) | |
+| (95\|102), 197 points, distance 5.0, id 33 | 2026-12-24 14:44 | On the way (before: 420 of 420, no troops) | |
+| (97\|96), 193 points, distance 6.7, id 8 | 2026-12-24 13:04 | 190 of 270, no troops, empty, wait some hours | 0 |
