@@ -188,6 +188,13 @@ Other units: light cavalry, heavy cavalry, ram, trebuchet, noble.
 - Farm: level 1 = 100, level 2 = 303
 - Clay pit, before the bonus: level 1 = 60/h, level 2 = 67/h
 
+### Marketplace (page: /game/market, offers: /game/market/offers)
+
+- Needs HQ 5. Costs 160 lumber, 135 clay, 100 iron, 10 food. Gives 31 points.
+- Level 1 has 2 merchants, 1,000 resources each.
+- Offered resources leave the village when the offer is posted. Withdraw is possible.
+- Neither side of an offer can be more than 2 times the other.
+
 ### Rebel targets from (91|99)
 
 | Target | Distance (fields) |

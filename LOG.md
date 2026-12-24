@@ -2,6 +2,19 @@
 
 Times are UTC. Swedish winter time is UTC + 1 hour.
 
+## 2026-12-24 13:40, Marketplace visit (extra)
+
+- Built Marketplace 1. It has 2 merchants, 1,000 resources each.
+- Posted 2 offers: 500 iron for 500 lumber, and 500 iron for 750 lumber. The 1,000 iron left the stock. Withdraw returns it.
+- Open offers from SirJohn (100|99), 2.5 hours travel: 1,000 clay for 500, 700 or 800 iron. Not accepted, because this needs approval.
+- Raid (88|95), 5 spearmen: sent. Lands at 15:17, home at about 16:57.
+- Raids (93|96), (87|99) and (94|96) landed. The reports are not read yet.
+- Leaderboard:
+  - Owner: rank 6 of 10, 293 points (+43 since turn 24). The Marketplace alone gave 31 points.
+  - Rank 5: joel, 426 points. Gap 133.
+  - Leader: Ned Stark, 1,983 points. Gap 1,690 (was 1,733).
+- Next visit: 14:16, turn 25.
+
 ## 2026-12-24 13:04, turn 24
 
 - Four raids landed, no losses: (88|95) 300 of 300, (97|96) 190 of 270, (92|97) 150 of 150, (94|100) 150 of 150.
@@ -365,7 +378,7 @@ Times are UTC. Swedish winter time is UTC + 1 hour.
 | (92\|97) | 2026-12-24 12:37 | 150 of 150 | 0 |
 | (94\|100) | 2026-12-24 12:56 | 150 of 150 | 0 |
 | (87\|99) | 2026-12-24 13:12 | On the way (before: 270 of 270) | |
-| (88\|95) | 2026-12-24 12:29 | 300 of 300, more loot is probable | 0 |
+| (88\|95) | 2026-12-24 15:17 | On the way (before: 300 of 300) | |
 | (86\|97) | 2026-12-24 14:52 | On the way (before: 180 of 180) | |
 | (93\|101), 194 points, distance 2.8, id 34 | 2026-12-24 14:01 | On the way (before: 300 of 300, no troops) | |
 | (93\|96), 203 points, distance 3.6, id 36 | 2026-12-24 13:04 | On the way (before: 300 of 300, no troops) | |
