@@ -2,6 +2,22 @@
 
 Times are UTC. Swedish winter time is UTC + 1 hour.
 
+## 2026-12-24 05:33, turn 18
+
+- 36 spearmen came home. The raid on (92|97), 5 spearmen, landed at 05:32. Its report is not read yet.
+- Raid (95|102), 12 spearmen: sent. Lands at about 07:13, home at about 08:53.
+- Raid (94|96), 10 spearmen: sent. Lands at about 06:58, home at about 08:23.
+- Raid (86|97), 8 spearmen: sent. Lands at about 07:21, home at about 09:09.
+- Raid (97|96), 6 spearmen: sent. This is a test for troops. Lands at about 07:47, home at about 10:01.
+- Raids on the way: (92|97) home at 06:17, (93|101) home at about 06:40, (94|100) home at about 06:53.
+- Clay Pit 9 gives 368 clay per hour. Queued Clay Pit 10 and HQ 7.
+- Trained 2 swordsmen, the first ones. Spearmen: 62.
+- The small rebels grow: from 82 points to between 92 and 108 points.
+- Rank 7 of 9, 183 points before these upgrades.
+- Completed raids with a report read: 29. Total loot: 7,586. Losses: 0.
+- Next visit: 06:54.
+- Next plan: Lumber or iron next, HQ 8. More swordsmen. 26 spearmen to (93|96), (93|101) and (88|95).
+
 ## 2026-12-24 04:47, turn 17
 
 - Raid (94|96), 12 spearmen: loot 360 of 360, no losses. Home.
@@ -245,9 +261,9 @@ Times are UTC. Swedish winter time is UTC + 1 hour.
 | (94\|100) | 2026-12-24 05:50 | On the way (before: 63 of 210) | |
 | (87\|99) | 2026-12-24 04:11 | 266 of 300, empty, wait some hours | 0 |
 | (88\|95) | 2026-12-24 03:36 | 300 of 300, more loot is probable | 0 |
-| (86\|97) | 2026-12-23 21:52 | 240 of 240, more loot is probable | 0 |
+| (86\|97) | 2026-12-24 07:21 | On the way (before: 240 of 240) | |
 | (93\|101), 194 points, distance 2.8, id 34 | 2026-12-24 05:43 | On the way (before: 300 of 300, no troops) | |
 | (93\|96), 203 points, distance 3.6, id 36 | 2026-12-24 04:03 | 300 of 300, no troops, more loot is probable | 0 |
-| (94\|96), 193 points, distance 4.2, id 12 | 2026-12-24 03:21 | 360 of 360, no troops, more loot is probable | 0 |
-| (95\|102), 197 points, distance 5.0, id 33 | 2026-12-24 03:36 | 180 of 180, no troops, more loot is probable | 0 |
-| (97\|96), 193 points, distance 6.7, id 8 | Never, can have troops | | |
+| (94\|96), 193 points, distance 4.2, id 12 | 2026-12-24 06:58 | On the way (before: 360 of 360, no troops) | |
+| (95\|102), 197 points, distance 5.0, id 33 | 2026-12-24 07:13 | On the way (before: 180 of 180, no troops) | |
+| (97\|96), 193 points, distance 6.7, id 8 | 2026-12-24 07:47 | On the way, test | |
