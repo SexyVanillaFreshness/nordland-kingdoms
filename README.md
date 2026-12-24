@@ -167,7 +167,7 @@ Next visit = the earliest of these times:
 | Unit | Needs | Cost (lumber, clay, iron, food) |
 |---|---|---|
 | Spearman | Barracks 1 | 40, 25, 15, 1 |
-| Swordsman | Blacksmith 1 | Not shown yet |
+| Swordsman | Blacksmith 1 | 40, 25, 50, 1 |
 | Axeman | Blacksmith 5, Barracks 5, research | Not shown yet |
 | Spy | HQ 10, Barracks 5 | Not shown yet |
 

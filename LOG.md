@@ -2,6 +2,22 @@
 
 Times are UTC. Swedish winter time is UTC + 1 hour.
 
+## 2026-12-24 02:51, turn 16
+
+- 11 spearmen came home from (93|101) and 12 from (93|96). No new raid landed.
+- Raid (93|101), 10 spearmen: sent. Lands at about 03:48, home at about 04:44.
+- Raid (93|96), 10 spearmen: sent. Lands at about 04:03, home at about 05:15.
+- Raid (87|99), 10 spearmen: sent. Lands at about 04:11, home at about 05:31.
+- Raids on the way: (94|96) home at about 04:45, (88|95) and the test on (95|102) home at about 05:16.
+- Lumber Mill 10 raised lumber from 368 to 498 per hour. Clay is the bottleneck now.
+- Queued Clay Pit 6 and 7, and Farm 3.
+- Blacksmith 1 opened the swordsman: 40 / 25 / 50, 1 food.
+- Training 4 spearmen. Total: 62.
+- Rank 7 of 9, 162 points before these upgrades.
+- Completed raids: 23. Total loot: 5,880. Losses: 0.
+- Next visit: 04:46.
+- Next plan: Clay Pit 8 to 10. Swordsmen from the iron surplus before 2026-12-28. HQ 6 and higher for the wall and the stable.
+
 ## 2026-12-24 01:56, turn 15
 
 - Raid (92|97), 8 spearmen: loot 156 of 240, no losses. Home. This target is empty now.
@@ -208,11 +224,11 @@ Times are UTC. Swedish winter time is UTC + 1 hour.
 |---|---|---|---|
 | (92\|97) | 2026-12-24 01:09 | 156 of 240, empty, wait some hours | 0 |
 | (94\|100) | 2026-12-23 21:07 | 63 of 210, empty, wait some hours | 0 |
-| (87\|99) | 2026-12-24 00:13 | 300 of 300, more loot is probable | 0 |
+| (87\|99) | 2026-12-24 04:11 | On the way (before: 300 of 300) | |
 | (88\|95) | 2026-12-24 03:36 | On the way (before: 390 of 390) | |
 | (86\|97) | 2026-12-23 21:52 | 240 of 240, more loot is probable | 0 |
-| (93\|101), 194 points, distance 2.8, id 34 | 2026-12-24 01:21 | 330 of 330, no troops, more loot is probable | 0 |
-| (93\|96), 203 points, distance 3.6, id 36 | 2026-12-24 01:36 | 360 of 360, no troops, more loot is probable | 0 |
+| (93\|101), 194 points, distance 2.8, id 34 | 2026-12-24 03:48 | On the way (before: 330 of 330, no troops) | |
+| (93\|96), 203 points, distance 3.6, id 36 | 2026-12-24 04:03 | On the way (before: 360 of 360, no troops) | |
 | (94\|96), 193 points, distance 4.2, id 12 | 2026-12-24 03:21 | On the way (before: 150 of 150, no troops) | |
 | (95\|102), 197 points, distance 5.0, id 33 | 2026-12-24 03:36 | On the way, test | |
 | (97\|96), 193 points, distance 6.7, id 8 | Never, can have troops | | |
