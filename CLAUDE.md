@@ -17,7 +17,7 @@ Read README.md for strategy and data. LOG.md has the state after each turn.
 1. Open /game/village. Read stock, queues, garrison and commands.
 2. Incoming attack: report it first. Then defend or move the troops out.
 3. Read new reports. Record loot and losses for each target.
-4. Send troops at home to rebels. Choose the nearest target with loot left. Do not repeat a raid that lost troops.
+4. Send troops at home to rebels. Choose the nearest target with loot left. Do not repeat a raid that lost troops. Wait 1 second between the number and the Attack click. Then check that the number of troops at home went down.
 5. Spend resources by the phase in README section 13. In phase 1:
    1. Spearmen, while raid loads are full
    2. Mines to level 5, then to the next multiple of 5

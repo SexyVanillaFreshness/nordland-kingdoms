@@ -2,6 +2,20 @@
 
 Times are UTC. Swedish winter time is UTC + 1 hour.
 
+## 2026-12-24 09:27, turn 21
+
+- No new raid landed. 35 spearmen were home, and all were sent out:
+  - (93|96), 10 spearmen. Home at about 11:50.
+  - (95|102), 14 spearmen. Home at about 12:46.
+  - (94|100), 5 spearmen. Home at about 11:33.
+  - (86|97), 6 spearmen. Home at about 13:01.
+- The first two clicks for (95|102) did not send the troops, because they came too fast after the number was typed. A wait of 1 second fixed it.
+- Iron Mine 9 gives 368 iron per hour. Queued Iron Mine 10.
+- Rank 7 of 10, 215 points before this upgrade.
+- Completed raids: 39. Total loot: 10,226. Losses: 0. Troops: 81 spearmen, 2 swordsmen.
+- Next visit: 10:48. About 29 spearmen are home then.
+- Next plan: HQ 9 and 10. Raid (93|101), (88|95), (97|96) and (92|97). Wall 1 before 2026-12-28.
+
 ## 2026-12-24 08:54, turn 20
 
 - Seven raids landed. All loads were full, no losses:
@@ -292,12 +306,12 @@ Times are UTC. Swedish winter time is UTC + 1 hour.
 | Target | Last raid | Load | Losses |
 |---|---|---|---|
 | (92\|97) | 2026-12-24 09:39 | On the way (before: 150 of 150) | |
-| (94\|100) | 2026-12-24 05:50 | 210 of 210 | 0 |
+| (94\|100) | 2026-12-24 10:30 | On the way (before: 210 of 210) | |
 | (87\|99) | 2026-12-24 10:14 | On the way (before: 266 of 300) | |
 | (88\|95) | 2026-12-24 08:35 | 240 of 240, more loot is probable | 0 |
-| (86\|97) | 2026-12-24 07:21 | 240 of 240, more loot is probable | 0 |
+| (86\|97) | 2026-12-24 11:14 | On the way (before: 240 of 240) | |
 | (93\|101), 194 points, distance 2.8, id 34 | 2026-12-24 09:51 | On the way (before: 240 of 240, no troops) | |
-| (93\|96), 203 points, distance 3.6, id 36 | 2026-12-24 08:07 | 300 of 300, no troops, more loot is probable | 0 |
+| (93\|96), 203 points, distance 3.6, id 36 | 2026-12-24 10:38 | On the way (before: 300 of 300, no troops) | |
 | (94\|96), 193 points, distance 4.2, id 12 | 2026-12-24 10:19 | On the way (before: 300 of 300, no troops) | |
-| (95\|102), 197 points, distance 5.0, id 33 | 2026-12-24 07:13 | 360 of 360, no troops, more loot is probable | 0 |
+| (95\|102), 197 points, distance 5.0, id 33 | 2026-12-24 11:06 | On the way (before: 360 of 360, no troops) | |
 | (97\|96), 193 points, distance 6.7, id 8 | 2026-12-24 07:47 | 180 of 180, no troops, more loot is probable | 0 |
