@@ -2,6 +2,23 @@
 
 Times are UTC. Swedish winter time is UTC + 1 hour.
 
+## 2026-12-24 06:55, turn 19
+
+- Raid (93|101), 14 spearmen: loot 420 of 420, no losses. Home.
+- Raid (94|100), 7 spearmen: loot 210 of 210, no losses. Home. It recovered in about 9 hours.
+- Raid (92|97), 5 spearmen: loot 150 of 150, no losses. Home. It recovered in about 4 hours.
+- Raid (93|96), 10 spearmen: sent. Lands at about 08:07, home at about 09:19.
+- Raid (93|101), 8 spearmen: sent. Lands at about 07:52, home at about 08:48.
+- Raid (88|95), 8 spearmen: sent. Lands at about 08:35, home at about 10:15.
+- Raids on the way: (94|96) home at about 08:23, (95|102) at about 08:53, (86|97) at about 09:09, test (97|96) at about 10:01.
+- Clay Pit 10 gives 498 clay per hour. Iron is the bottleneck now (230 per hour).
+- Queued Iron Mine 6 and 7, and HQ 8.
+- Training 2 spearmen. Total: 64 spearmen, 2 swordsmen.
+- Rank 7 of 9, 194 points before these upgrades.
+- Completed raids: 32. Total loot: 8,366. Losses: 0.
+- Next visit: 08:53.
+- Next plan: Iron Mine to 10. HQ 9 and 10. Read the test on (97|96). 7 spearmen to (87|99) and 5 to (92|97).
+
 ## 2026-12-24 05:33, turn 18
 
 - 36 spearmen came home. The raid on (92|97), 5 spearmen, landed at 05:32. Its report is not read yet.
@@ -257,13 +274,13 @@ Times are UTC. Swedish winter time is UTC + 1 hour.
 
 | Target | Last raid | Load | Losses |
 |---|---|---|---|
-| (92\|97) | 2026-12-24 05:32 | On the way (before: 156 of 240) | |
-| (94\|100) | 2026-12-24 05:50 | On the way (before: 63 of 210) | |
+| (92\|97) | 2026-12-24 05:32 | 150 of 150 | 0 |
+| (94\|100) | 2026-12-24 05:50 | 210 of 210 | 0 |
 | (87\|99) | 2026-12-24 04:11 | 266 of 300, empty, wait some hours | 0 |
-| (88\|95) | 2026-12-24 03:36 | 300 of 300, more loot is probable | 0 |
+| (88\|95) | 2026-12-24 08:35 | On the way (before: 300 of 300) | |
 | (86\|97) | 2026-12-24 07:21 | On the way (before: 240 of 240) | |
-| (93\|101), 194 points, distance 2.8, id 34 | 2026-12-24 05:43 | On the way (before: 300 of 300, no troops) | |
-| (93\|96), 203 points, distance 3.6, id 36 | 2026-12-24 04:03 | 300 of 300, no troops, more loot is probable | 0 |
+| (93\|101), 194 points, distance 2.8, id 34 | 2026-12-24 07:52 | On the way (before: 420 of 420, no troops) | |
+| (93\|96), 203 points, distance 3.6, id 36 | 2026-12-24 08:07 | On the way (before: 300 of 300, no troops) | |
 | (94\|96), 193 points, distance 4.2, id 12 | 2026-12-24 06:58 | On the way (before: 360 of 360, no troops) | |
 | (95\|102), 197 points, distance 5.0, id 33 | 2026-12-24 07:13 | On the way (before: 180 of 180, no troops) | |
 | (97\|96), 193 points, distance 6.7, id 8 | 2026-12-24 07:47 | On the way, test | |
