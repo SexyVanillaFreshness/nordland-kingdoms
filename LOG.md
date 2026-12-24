@@ -2,6 +2,23 @@
 
 Times are UTC. Swedish winter time is UTC + 1 hour.
 
+## 2026-12-24 01:56, turn 15
+
+- Raid (92|97), 8 spearmen: loot 156 of 240, no losses. Home. This target is empty now.
+- Raid (93|101), 11 spearmen: loot 330 of 330, no losses. Home at 02:17.
+- Raid (93|96), 12 spearmen: loot 360 of 360, no losses. Home at 02:49.
+- Raid (94|96), 12 spearmen: sent. Lands at about 03:21, home at about 04:45.
+- Raid (88|95), 10 spearmen: sent. Lands at about 03:36, home at about 05:16.
+- Raid (95|102), 6 spearmen: sent. This is a test for troops. Lands at about 03:36, home at about 05:16.
+- Queued Blacksmith 1 (250 / 205 / 370, 10 food) and Lumber Mill 10.
+- Lumber Mill 9 gives 368 lumber per hour.
+- Training 7 spearmen. Total: 58.
+- Stock after orders: about 22 lumber, 63 clay, 476 iron.
+- Rank 7 of 9, 132 points.
+- Completed raids: 23. Total loot: 5,880. Losses: 0.
+- Next visit: 02:50.
+- Next plan: see the swordsman cost. Farm 3, because food is at about 174 free. Clay Pit to 10 step by step, because clay is low now. Raid (93|101), (87|99) and (93|96).
+
 ## 2026-12-24 00:24, turn 14
 
 - Raid (92|97), 7 spearmen: loot 210 of 210, no losses. Home.
@@ -189,13 +206,13 @@ Times are UTC. Swedish winter time is UTC + 1 hour.
 
 | Target | Last raid | Load | Losses |
 |---|---|---|---|
-| (92\|97) | 2026-12-24 01:09 | On the way (before: 210 of 210) | |
+| (92\|97) | 2026-12-24 01:09 | 156 of 240, empty, wait some hours | 0 |
 | (94\|100) | 2026-12-23 21:07 | 63 of 210, empty, wait some hours | 0 |
 | (87\|99) | 2026-12-24 00:13 | 300 of 300, more loot is probable | 0 |
-| (88\|95) | 2026-12-23 21:07 | 390 of 390, more loot is probable | 0 |
+| (88\|95) | 2026-12-24 03:36 | On the way (before: 390 of 390) | |
 | (86\|97) | 2026-12-23 21:52 | 240 of 240, more loot is probable | 0 |
-| (93\|101), 194 points, distance 2.8, id 34 | 2026-12-24 01:21 | On the way (before: 330 of 330, no troops) | |
-| (93\|96), 203 points, distance 3.6, id 36 | 2026-12-24 01:36 | On the way (before: 150 of 150, no troops) | |
-| (94\|96), 193 points, distance 4.2, id 12 | 2026-12-24 00:18 | 150 of 150, no troops, more loot is probable | 0 |
-| (95\|102), 197 points, distance 5.0, id 33 | Never, can have troops | | |
+| (93\|101), 194 points, distance 2.8, id 34 | 2026-12-24 01:21 | 330 of 330, no troops, more loot is probable | 0 |
+| (93\|96), 203 points, distance 3.6, id 36 | 2026-12-24 01:36 | 360 of 360, no troops, more loot is probable | 0 |
+| (94\|96), 193 points, distance 4.2, id 12 | 2026-12-24 03:21 | On the way (before: 150 of 150, no troops) | |
+| (95\|102), 197 points, distance 5.0, id 33 | 2026-12-24 03:36 | On the way, test | |
 | (97\|96), 193 points, distance 6.7, id 8 | Never, can have troops | | |
