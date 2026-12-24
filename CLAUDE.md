@@ -24,5 +24,7 @@ Read README.md for strategy and data. LOG.md has the state after each turn.
    3. Farm or warehouse, when it blocks the next step
    4. HQ 5 and Barracks 3, ready before 2026-12-27
 6. Calculate the next visit (README section 10).
-7. Update LOG.md, commit and push.
-8. Schedule the next visit. Play day and night. Keep at least 30 minutes between visits, unless an attack is on the way.
+7. Open the leaderboard. Read the owner's rank and points, the points of the player one rank above, and the points of the leader. Compare the two gaps with the last turn in LOG.md.
+8. Update LOG.md, commit and push. Include the leaderboard numbers from step 7.
+9. Schedule the next visit. Play day and night. Keep at least 30 minutes between visits, unless an attack is on the way.
+10. In the final report, always give the owner's points, the change since the last turn, the rank, and both gaps. Say if the owner is catching up: yes if the gap became smaller, no if it became larger or stayed the same. If there is no earlier gap to compare, say that.
