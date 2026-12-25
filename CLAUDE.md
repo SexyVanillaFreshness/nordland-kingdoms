@@ -13,6 +13,10 @@ Read README.md for strategy and data. LOG.md has the state after each turn.
 - If the game asks for a sign-in and nobody is there, stop and report it.
 - If the developer withdraws permission, stop scheduled play.
 
+## Browser
+
+Play in the cloud browser, not in the browser on the owner's PC (owner's request, 2026-12-25). The PC can be off. Schedule each visit without `requires_local_device`.
+
 ## Each turn
 
 1. Open /game/village. Read stock, queues, garrison and commands.
