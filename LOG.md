@@ -2,6 +2,30 @@
 
 Times are UTC. Swedish winter time is UTC + 1 hour.
 
+## 2026-12-25 19:28, turn 52
+
+- First turn in the cloud browser. The owner moved this visit forward from 19:57 to 19:25.
+- No raid landed since turn 51. Total stays: 170 raids, 45,060 loot, 0 losses.
+- Three new rebel targets for light cavalry. The rally point page shows "Rebels" for each:
+  - (101|98) id 11, 195 points, distance 10.0: 5 light cavalry, lands 21:21, home at about 23:12.
+  - (101|103) id 3, 161 points, distance 10.8: 4 light cavalry, lands 21:29, home at about 23:28.
+  - (96|91) id 10, 193 points, distance 9.4: 4 light cavalry, lands 21:15, home at about 22:59.
+- 20 spearmen were home, and all were sent out:
+  - (93|96) 12, lands 20:38, home at about 21:46.
+  - (93|101) 5, lands 20:23, home at about 21:17.
+  - (92|97) 3, lands 20:12, home at about 20:55.
+- Queued Clay Pit 13 (ready at 19:37). Training 8 swordsmen, ready at 19:44. Total then: 20.
+- Change of plan: Clay Pit 13 before Iron Mine 15. Reason: clay was the resource that blocked Iron Mine 15 (1,339 lumber, 1,339 clay, 1,088 iron).
+- Stock after orders: 645 lumber, 166 clay, 285 iron.
+- Troops: 117 spearmen, 12 swordsmen, 33 light cavalry.
+- Leaderboard (read before Clay Pit 13 was ready):
+  - Owner: rank 5 of 11, 733 points (+26 since turn 51).
+  - Rank 4: Wayne De France, 1,017 points (+31). Gap 284 (was 279).
+  - Leader: Ned Stark, 2,468 points. Gap 1,735 (was 1,761).
+  - Rank 6: joel, 703 points, 30 points behind the owner.
+- Next visit: 20:57. About 41 spearmen and 9 light cavalry are home then.
+- Next plan: Iron Mine 15, more swordsmen. Test (95|102) with 2 light cavalry.
+
 ## 2026-12-25 18:46, turn 51
 
 - Eight raids landed, no losses: (96|93) 375 of 375, (93|96) 360 of 360, (87|99) 300 of 300, (97|96) 240 of 240, (86|97) 225 of 225, (93|101) 180 of 180, (92|97) 150 of 150, (95|102) 0 of 300.
@@ -983,13 +1007,13 @@ Times are UTC. Swedish winter time is UTC + 1 hour.
 
 | Target | Last raid | Load | Losses |
 |---|---|---|---|
-| (92\|97) | 2026-12-25 19:31 | On the way (before: 150 of 150) | |
+| (92\|97) | 2026-12-25 20:12 | Two raids on the way (before: 150 of 150) | |
 | (94\|100) | 2026-12-25 19:48 | On the way (before: 210 of 210) | |
 | (87\|99) | 2026-12-25 20:04 | On the way (before: 300 of 300) | |
 | (88\|95) | 2026-12-25 20:23 | On the way (before: 164 of 270) | |
 | (86\|97) | 2026-12-25 20:31 | On the way (before: 225 of 225) | |
-| (93\|101), 194 points, distance 2.8, id 34 | 2026-12-25 19:42 | On the way (before: 180 of 180, no troops) | |
-| (93\|96), 203 points, distance 3.6, id 36 | 2026-12-25 18:47 | 360 of 360, no troops | 0 |
+| (93\|101), 199 points, distance 2.8, id 34 | 2026-12-25 20:23 | Two raids on the way (before: 180 of 180, no troops) | |
+| (93\|96), 206 points, distance 3.6, id 36 | 2026-12-25 20:38 | On the way (before: 360 of 360, no troops) | |
 | (94\|96), 193 points, distance 4.2, id 12 | 2026-12-25 20:08 | On the way (before: 180 of 180, no troops) | |
 | (95\|102), 197 points, distance 5.0, id 33 | 2026-12-25 18:35 | 0 of 300, empty, wait some hours | 0 |
 | (97\|96), 193 points, distance 6.7, id 8 | 2026-12-25 20:55 | On the way (before: 240 of 240, no troops) | |
@@ -997,3 +1021,6 @@ Times are UTC. Swedish winter time is UTC + 1 hour.
 | (96\|102), distance 5.8, id 32 | 2026-12-25 19:52 | On the way (before: 450 of 450, no troops) | |
 | (96\|93), 179 points, distance 7.8, id 14 | 2026-12-25 20:14 | On the way (before: 375 of 375) | |
 | (99\|99), 189 points, distance 8.0, id 7 | 2026-12-25 20:16 | On the way (before: 190 of 375) | |
+| (96\|91), 193 points, distance 9.4, id 10 | 2026-12-25 21:15 | On the way (first raid) | |
+| (101\|98), 195 points, distance 10.0, id 11 | 2026-12-25 21:21 | On the way (first raid) | |
+| (101\|103), 161 points, distance 10.8, id 3 | 2026-12-25 21:29 | On the way (first raid) | |
