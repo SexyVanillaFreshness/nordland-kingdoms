@@ -2,6 +2,28 @@
 
 Times are UTC. Swedish winter time is UTC + 1 hour.
 
+## 2026-12-25 11:12, turn 42
+
+- Four raids landed, no losses: (95|102) 450 of 450, (92|97) 300 of 300, (88|95) 270 of 270, (86|97) 165 of 360.
+- (86|97) is empty now. Wait some hours.
+- 35 spearmen were home, and all were sent out:
+  - (93|101) 13, home at about 13:00.
+  - (94|96) 12, home at about 13:54.
+  - (97|96) 10, home at about 15:28.
+- Troops on the way home: (92|97) 10 at 11:37, (95|102) 15 at 11:50, (88|95) 9 at 11:51, (86|97) 12 at 12:05, (97|96) 11 at 12:08.
+- Raids on the way: (93|96) 14 home at about 12:29, (87|99) 11 at about 12:44.
+- Queued Clay Pit 12. It is ready at 11:19.
+- Stock after orders: 810 lumber, 487 clay, 572 iron. Iron Mine 13 gives 779 per hour.
+- The light cavalry research is ready at 13:41.
+- Completed raids: 127. Total loot: 33,868. Losses: 0. Troops: 117 spearmen, 4 swordsmen.
+- Leaderboard (read before Clay Pit 12 was ready):
+  - Owner: rank 5 of 11, 648 points (+31 since turn 41).
+  - Rank 4: Wayne De France, 910 points. Gap 262 (was 293).
+  - Leader: Ned Stark, 2,326 points. Gap 1,678 (was 1,709).
+  - Rank 6: joel, 616 points (+34), 32 points behind the owner (was 35).
+- Next visit: 12:09. About 57 spearmen are home then.
+- Next plan: raid (95|102), (88|95), (92|97), (94|100) and (86|97). Save iron for light cavalry at 13:41.
+
 ## 2026-12-25 10:11, turn 41
 
 - Six raids landed, no losses: (93|96) 480 of 480, (93|101) 390 of 390, (94|96) 360 of 360, (97|96) 330 of 330, (92|97) 300 of 300, (94|100) 150 of 300.
@@ -737,13 +759,13 @@ Times are UTC. Swedish winter time is UTC + 1 hour.
 
 | Target | Last raid | Load | Losses |
 |---|---|---|---|
-| (92\|97) | 2026-12-25 10:55 | On the way (before: 300 of 300) | |
+| (92\|97) | 2026-12-25 10:55 | 300 of 300 | 0 |
 | (94\|100) | 2026-12-25 09:41 | 150 of 300, empty, wait some hours | 0 |
 | (87\|99) | 2026-12-25 11:28 | On the way (before: 270 of 270) | |
-| (88\|95) | 2026-12-25 10:16 | On the way (before: 55 of 330) | |
-| (86\|97) | 2026-12-25 10:23 | On the way (before: 330 of 330) | |
-| (93\|101), 194 points, distance 2.8, id 34 | 2026-12-25 09:34 | 390 of 390, no troops | 0 |
+| (88\|95) | 2026-12-25 10:16 | 270 of 270 | 0 |
+| (86\|97) | 2026-12-25 10:23 | 165 of 360, empty, wait some hours | 0 |
+| (93\|101), 194 points, distance 2.8, id 34 | 2026-12-25 12:07 | On the way (before: 390 of 390, no troops) | |
 | (93\|96), 203 points, distance 3.6, id 36 | 2026-12-25 11:20 | On the way (before: 480 of 480, no troops) | |
-| (94\|96), 193 points, distance 4.2, id 12 | 2026-12-25 09:14 | 360 of 360, no troops | 0 |
-| (95\|102), 197 points, distance 5.0, id 33 | 2026-12-25 10:15 | On the way (before: 420 of 420, no troops) | |
-| (97\|96), 193 points, distance 6.7, id 8 | 2026-12-25 10:01 | 330 of 330, no troops | 0 |
+| (94\|96), 193 points, distance 4.2, id 12 | 2026-12-25 12:34 | On the way (before: 360 of 360, no troops) | |
+| (95\|102), 197 points, distance 5.0, id 33 | 2026-12-25 10:15 | 450 of 450, no troops | 0 |
+| (97\|96), 193 points, distance 6.7, id 8 | 2026-12-25 13:21 | On the way (before: 330 of 330, no troops) | |
