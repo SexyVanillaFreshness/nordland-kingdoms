@@ -276,6 +276,48 @@ An empty rebel with 82 points makes only about 30 loot per hour (63 in 128 minut
 - Watch neighbors for no growth. An inactive player can become a target after protection, if the account owner approves.
 - Do not take a second village before both villages can be defended.
 
+## 14. Long-term plan (2026-12-25)
+
+The account owner wants this plan kept, but adapted to what happens. It is a guide, not a fixed order. The army sizes are estimates. If a report, an attack or new game data does not agree with the plan, change the plan and write the reason in LOG.md. The limits in CLAUDE.md do not change.
+
+| When (UTC) | Goal | Troops |
+|---|---|---|
+| Now to 2026-12-28 10:27 | Use the protection time | About 40 light cavalry, 100 swordsmen |
+| 2026-12-28 to about 2027-01-02 | Defend and grow | Cavalry raids, infantry stays home |
+| From 2027-01-02 | Build the offense | Axemen, more cavalry, rams, spies |
+| Later | Second village | HQ 25, Blacksmith 20, Manor, nobleman |
+
+### Troops
+
+- Light cavalry become the main raiders. Spearmen continue to raid until the cavalry can replace them, then they defend.
+- Swordsmen are for defense. Axemen are for battles, not for loot.
+- From 2027-01-02, nearby rebels can recruit. Send a spy or a small test group first.
+
+### Defense
+
+- Continue the wall.
+- From 2026-12-28, keep most infantry at home. Spend resources before long gaps.
+- Large attack: move the troops out and spend the stock.
+
+### Attack on a player
+
+Not before 2026-12-28 10:27. After that, all of these must be true:
+
+1. The home guard stays home during the attack.
+2. A spy report shows a win with bad luck.
+3. The target is near, weak, and has no growth for 2 days or more.
+4. The attack lands between 08:00 and 23:00.
+5. The account owner approves that player.
+
+First candidate to watch: Jonathan Linden (97|95), 255 points on 2026-12-24. Check the points again. Do not attack without approval.
+
+### When to change the plan
+
+- A player attacks or spies on us: put defense first.
+- Rebel loads drop: train fewer raiders and build more mines.
+- A raid loses troops: stop raids on that target and scout it.
+- The game rules or unit data are different from this file: use the game data.
+
 ## Sources
 
 - NK data: in-game pages World rules, Changelog, Headquarters, Barracks, Warehouse, Farm, Clay Pit, Map

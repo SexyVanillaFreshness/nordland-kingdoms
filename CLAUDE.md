@@ -19,11 +19,11 @@ Read README.md for strategy and data. LOG.md has the state after each turn.
 2. Incoming attack: report it first. Then defend or move the troops out.
 3. Read new reports. Record loot and losses for each target.
 4. Send troops at home to rebels. Choose the nearest target with loot left. Do not repeat a raid that lost troops. Wait 1 second between the number and the Attack click. Then check that the number of troops at home went down.
-5. Spend resources by the phase in README section 13. In phase 1:
-   1. Spearmen, while raid loads are full
-   2. Mines to level 5, then to the next multiple of 5
+5. Spend resources by the plan in README section 14. Adapt it to what happened since the last turn, and write each change of plan with its reason in LOG.md. Until 2026-12-28 10:27 UTC:
+   1. Light cavalry, while raid loads are good
+   2. Swordsmen and the wall
    3. Farm or warehouse, when it blocks the next step
-   4. HQ 5 and Barracks 3, ready before 2026-12-27
+   4. Mines, to the next multiple of 5
 6. Calculate the next visit (README section 10).
 7. Open the leaderboard. Read the owner's rank and points, the points of the player one rank above, and the points of the leader. Compare the two gaps with the last turn in LOG.md.
 8. Update LOG.md, commit and push. Include the leaderboard numbers from step 7.
