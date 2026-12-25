@@ -209,6 +209,13 @@ Other units: light cavalry, heavy cavalry, ram, trebuchet, noble.
 | (87\|99) | 4.0 |
 | (88\|95) | 5.0 |
 | (86\|97) | 5.4 |
+| (96\|96), id 2, 219 points | 5.8 |
+| (96\|102), id 32 | 5.8 |
+| (96\|93), id 14, 179 points | 7.8 |
+| (101\|98), id 11, 188 points | 10.0 |
+
+Map with a center: `/game/map?x=98&y=95`. More rebels, ids not confirmed: (99\|99), (96\|91), (102\|99), (102\|92), (99\|104), (101\|103).
+Do not raid: (97\|95) Jonathan Linden, (97\|99) Keeday, (100\|99) SirJohn. These are players.
 
 ### Key dates, if the village started with its protection
 
