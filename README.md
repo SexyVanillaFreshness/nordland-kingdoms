@@ -172,7 +172,7 @@ Next visit = the earliest of these times:
 | Spy | HQ 10, Barracks 5 | 80, 30, 20, 1 |
 | Ram | Workshop 1, research (3,100 / 1,800 / 2,600, 6 h) | Not shown yet |
 | Trebuchet | Blacksmith 12, Workshop 5, research | Not shown yet |
-| Light cavalry | Stable 3, research (2,400 / 1,600 / 3,500, about 5 h) | Not shown yet |
+| Light cavalry | Stable 3, research (2,400 / 1,600 / 3,500, about 5 h) | 135, 90, 200, 4 |
 | Heavy cavalry | Blacksmith 15, Stable 5, research | Not shown yet |
 
 | Unit | Speed (min per field) | Attack | Defense | Carry |
@@ -181,6 +181,7 @@ Next visit = the earliest of these times:
 | Swordsman | 25 | 15 | 30 | 20 |
 | Axeman | 21.7 | 30 | 5 | 15 |
 | Spy | 10 | 1 | 1 | 0 |
+| Light cavalry | 11.7 | 100 | 30 | 75 |
 
 The spearman is the best early raid unit: highest carry and lowest cost.
 
