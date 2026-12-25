@@ -168,8 +168,12 @@ Next visit = the earliest of these times:
 |---|---|---|
 | Spearman | Barracks 1 | 40, 25, 15, 1 |
 | Swordsman | Blacksmith 1 | 40, 25, 50, 1 |
-| Axeman | Blacksmith 5, Barracks 5, research | Not shown yet |
-| Spy | HQ 10, Barracks 5 | Not shown yet |
+| Axeman | Blacksmith 5, Barracks 5, research (1,400 / 700 / 900, 2 h 15 min) | Not shown yet |
+| Spy | HQ 10, Barracks 5 | 80, 30, 20, 1 |
+| Ram | Workshop 1, research | Not shown yet |
+| Trebuchet | Blacksmith 12, Workshop 5, research | Not shown yet |
+| Light cavalry | Stable 3, research | Not shown yet |
+| Heavy cavalry | Blacksmith 15, Stable 5, research | Not shown yet |
 
 | Unit | Speed (min per field) | Attack | Defense | Carry |
 |---|---|---|---|---|
