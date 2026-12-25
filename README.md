@@ -172,7 +172,7 @@ Next visit = the earliest of these times:
 | Spy | HQ 10, Barracks 5 | 80, 30, 20, 1 |
 | Ram | Workshop 1, research | Not shown yet |
 | Trebuchet | Blacksmith 12, Workshop 5, research | Not shown yet |
-| Light cavalry | Stable 3, research | Not shown yet |
+| Light cavalry | Stable 3, research (2,400 / 1,600 / 3,500, about 5 h) | Not shown yet |
 | Heavy cavalry | Blacksmith 15, Stable 5, research | Not shown yet |
 
 | Unit | Speed (min per field) | Attack | Defense | Carry |
