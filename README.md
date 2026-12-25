@@ -146,7 +146,7 @@ Next visit = the earliest of these times:
 | Night watch | 23:00 to 08:00 UTC (00:00 to 09:00 Swedish winter time). Defenders x1.5. Rebels do not get it |
 | Morale | On |
 | Fake limit | 1% of the attacker's points |
-| Seasons | About 7 days each. Winter marches 10 to 30% longer. Summer marches 5 to 15% shorter |
+| Seasons | About 7 days each. Winter marches 10 to 30% longer. Summer marches 5 to 15% shorter. Wet summer (read 2026-12-25): marches 5% faster, mines 10% more output |
 | Army recall | Within 5 minutes |
 | Every fifth mine level | A bigger step up |
 | Win condition | None |
