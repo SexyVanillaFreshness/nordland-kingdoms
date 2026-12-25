@@ -15,9 +15,9 @@ Read README.md for strategy and data. LOG.md has the state after each turn.
 
 ## Browser
 
-Play in the cloud browser, not in the browser on the owner's PC (owner's request, 2026-12-25). The PC can be off. Schedule each visit without `requires_local_device`.
+Play in the built-in browser of the Claude app on the owner's PC, every time, until the owner says otherwise (owner's request, 2026-12-25). Do not use the cloud browser: it asks for approval in each turn. Schedule each visit with `requires_local_device: true`. The PC and the Claude app must stay on.
 
-The owner may have to approve each browser call. Use few calls. Send raids from /game/rally_point/farming: set templates A and B, save them, then click A or B for each rebel village in one batch. A template click sends at once, so check the "Home" row after each click. Use only the "Rebels" list, never the "Players" list.
+Raids can be sent from /game/rally_point/farming: set templates A and B, save them, then click A or B for each rebel village. A template click sends at once, so check the "Home" row after each click. Use only the "Rebels" list, never the "Players" list.
 
 ## Each turn
 

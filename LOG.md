@@ -2,6 +2,21 @@
 
 Times are UTC. Swedish winter time is UTC + 1 hour.
 
+## 2026-12-25 21:06, turn 54
+
+- Short test turn in the cloud browser, 7 minutes after turn 53. The scheduled visit started, but the app asked for approval.
+- The owner decided to go back to the browser on the PC for all turns, until he says otherwise.
+- No new raids landed. No raids were sent, because only 1 spearman and 20 swordsmen were home. Nothing was built or trained: the stock is kept for the next turn.
+- Stock: 511 lumber, 247 clay, 235 iron.
+- Total stays: 185 raids, 49,015 loot, 0 losses.
+- Leaderboard: no change since turn 53.
+  - Owner: rank 5 of 11, 741 points (+0).
+  - Rank 4: Wayne De France, 1,099 points. Gap 358 (was 358).
+  - Leader: Ned Stark, 2,468 points. Gap 1,727 (was 1,727).
+  - Rank 6: joel, 734 points, 7 points behind the owner.
+- Next visit: 21:59, in the PC browser. About 47 spearmen and 16 light cavalry are home then, plus the 5 new light cavalry.
+- Next plan: the same as in turn 53.
+
 ## 2026-12-25 20:59, turn 53
 
 - Fifteen raids landed, no losses: (96|102) 450 of 450, (96|93) 450 of 450, (93|96) 360 of 360, (96|96) 360 of 360, (94|96) 330 of 330, (94|100) 300 of 300, (88|95) 300 of 300, (87|99) 240 of 240, (86|97) 240 of 240, (97|96) 225 of 300, (99|99) 220 of 375, (93|101) 120 of 120 and 150 of 150, (92|97) 120 of 120 and 90 of 90. Sum: 3,955, a new record for one turn.
