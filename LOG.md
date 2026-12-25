@@ -2,6 +2,35 @@
 
 Times are UTC. Swedish winter time is UTC + 1 hour.
 
+## 2026-12-25 22:00, turn 55
+
+- Played in the PC browser. It works without a new sign-in.
+- Seven raids landed, no losses: (101|98) 375 of 375, (96|91) 300 of 300, (101|103) 300 of 300, (92|97) 150 of 150, (93|101) 150 of 150, (95|102) 150 of 150, (94|100) 67 of 300. Sum: 1,492.
+- The three new targets at 9 to 11 fields all gave full loads. (95|102) has loot again. (94|100) is empty now, wait some hours.
+- 46 of 47 spearmen at home were sent out:
+  - (92|97) 5, lands 22:43, home at about 23:25.
+  - (93|101) 5, lands 22:54, home at about 23:48.
+  - (93|96) 12, lands 23:09, home at about 00:17.
+  - (88|95) 12, lands 23:35, home at about 01:10.
+  - (86|97) 12, lands 23:43, home at about 01:25.
+- All 16 light cavalry at home were sent out:
+  - (95|102) 5, lands 22:56, home at about 23:52.
+  - (96|96) 5, lands 23:05, home at about 00:10.
+  - (96|93) 6, lands 23:27, home at about 00:54.
+- Raids on the way: (96|102) 7 light cavalry home at 23:09, (87|99) 10 at 23:32, (94|96) 10 at 23:41.
+- Troops on the way home: (86|97) 8 at 22:13, (92|97) 5 at 22:25, (96|96) 12 at 22:29, (93|101) 5 at 22:47, (95|102) 2 light cavalry at 22:51, (96|91) 4 light cavalry at 22:59, (94|100) 10 at 23:00, (97|96) 10 at 23:03, (101|98) 5 light cavalry at 23:12, (101|103) 4 light cavalry at 23:28.
+- Queued Clay Pit 14 (ready at 22:10). Training 2 light cavalry, ready at 22:06 (total then: 40, the plan target), and 11 swordsmen, ready at 22:19 (total then: 31).
+- Change of plan: none.
+- Stock after orders: 274 lumber, 461 clay, about 46 iron. Per hour: 779 / 779 / 1,181.
+- Completed raids: 192. Total loot: 50,507. Losses: 0. Troops: 117 spearmen, 20 swordsmen, 38 light cavalry.
+- Leaderboard (read before Clay Pit 14 was ready):
+  - Owner: rank 6 of 11 (was 5), 756 points (+15 since turn 54). joel passed the owner.
+  - Rank 5: joel, 786 points (+52). Gap 30 (the owner was 7 points ahead).
+  - Rank 4: Wayne De France, 1,099 points (+0). Gap 343 (was 358).
+  - Leader: Ned Stark, 2,468 points. Gap 1,712 (was 1,727).
+- Next visit: 23:13. About 51 spearmen and 20 light cavalry are home then.
+- Next plan: swordsmen (31 of 100) and Clay Pit 15 or Lumber Mill 14. Raid the targets at 9 to 11 fields again with light cavalry.
+
 ## 2026-12-25 21:06, turn 54
 
 - Short test turn in the cloud browser, 7 minutes after turn 53. The scheduled visit started, but the app asked for approval.
@@ -1050,20 +1079,20 @@ Times are UTC. Swedish winter time is UTC + 1 hour.
 
 | Target | Last raid | Load | Losses |
 |---|---|---|---|
-| (92\|97) | 2026-12-25 21:42 | On the way (before: 90 of 90) | |
-| (94\|100) | 2026-12-25 22:00 | On the way (before: 300 of 300) | |
+| (92\|97) | 2026-12-25 22:43 | On the way (before: 150 of 150) | |
+| (94\|100) | 2026-12-25 22:00 | 67 of 300, empty, wait some hours | 0 |
 | (87\|99) | 2026-12-25 22:16 | On the way (before: 240 of 240) | |
-| (88\|95) | 2026-12-25 20:23 | 300 of 300 | 0 |
-| (86\|97) | 2026-12-25 20:31 | 240 of 240 | 0 |
-| (93\|101), 199 points, distance 2.8, id 34 | 2026-12-25 21:54 | On the way (before: 150 of 150, no troops) | |
-| (93\|96), 206 points, distance 3.6, id 36 | 2026-12-25 20:38 | 360 of 360 | 0 |
+| (88\|95) | 2026-12-25 23:35 | On the way (before: 300 of 300) | |
+| (86\|97) | 2026-12-25 23:43 | On the way (before: 240 of 240) | |
+| (93\|101), 199 points, distance 2.8, id 34 | 2026-12-25 22:54 | On the way (before: 150 of 150) | |
+| (93\|96), 206 points, distance 3.6, id 36 | 2026-12-25 23:09 | On the way (before: 360 of 360) | |
 | (94\|96), 206 points, distance 4.2, id 12 | 2026-12-25 22:20 | On the way (before: 330 of 330) | |
-| (95\|102), 197 points, distance 5.0, id 33 | 2026-12-25 21:56 | Test on the way (before: 0 of 300) | |
+| (95\|102), 197 points, distance 5.0, id 33 | 2026-12-25 22:56 | On the way (before: 150 of 150) | |
 | (97\|96), 203 points, distance 6.7, id 8 | 2026-12-25 20:55 | 225 of 300, empty, wait some hours | 0 |
-| (96\|96), 219 points, distance 5.8, id 2 | 2026-12-25 20:38 | 360 of 360 | 0 |
+| (96\|96), 219 points, distance 5.8, id 2 | 2026-12-25 23:05 | On the way (before: 360 of 360) | |
 | (96\|102), distance 5.8, id 32 | 2026-12-25 22:05 | On the way (before: 450 of 450) | |
-| (96\|93), 179 points, distance 7.8, id 14 | 2026-12-25 20:14 | 450 of 450 | 0 |
+| (96\|93), 179 points, distance 7.8, id 14 | 2026-12-25 23:27 | On the way (before: 450 of 450) | |
 | (99\|99), 195 points, distance 8.0, id 7 | 2026-12-25 20:16 | 220 of 375, empty, wait some hours | 0 |
-| (96\|91), 193 points, distance 9.4, id 10 | 2026-12-25 21:15 | On the way (first raid) | |
-| (101\|98), 195 points, distance 10.0, id 11 | 2026-12-25 21:21 | On the way (first raid) | |
-| (101\|103), 161 points, distance 10.8, id 3 | 2026-12-25 21:29 | On the way (first raid) | |
+| (96\|91), 193 points, distance 9.4, id 10 | 2026-12-25 21:15 | 300 of 300 | 0 |
+| (101\|98), 195 points, distance 10.0, id 11 | 2026-12-25 21:21 | 375 of 375 | 0 |
+| (101\|103), 161 points, distance 10.8, id 3 | 2026-12-25 21:29 | 300 of 300 | 0 |
