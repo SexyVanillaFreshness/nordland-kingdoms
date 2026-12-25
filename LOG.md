@@ -2,6 +2,33 @@
 
 Times are UTC. Swedish winter time is UTC + 1 hour.
 
+## 2026-12-25 16:27, turn 49
+
+- Five raids landed. All loads were full, no losses: (96|102) 300, (97|96) 270, (96|93) 225, (93|101) 180, (92|97) 150.
+- (93|96) landed at 16:29, during this turn. Its load is not counted yet.
+- (96|93) and (96|102) are good targets for light cavalry.
+- 11 light cavalry were home, and all were sent out:
+  - (96|102) 6, home at about 18:37.
+  - (96|93) 5, home at about 19:21.
+- 25 spearmen were home, and all were sent out:
+  - (92|97) 4, home at about 17:53.
+  - (93|101) 6, home at about 18:16.
+  - (94|100) 7, home at about 18:28.
+  - (97|96) 8, home at about 20:43.
+- Troops on the way home: (92|97) 5 at 17:02, (93|101) 6 at 17:08, (96|93) 3 light cavalry at 17:10, (96|102) 4 light cavalry at 17:31, (93|96) 12 at 17:37, (97|96) 9 at 18:32.
+- Raids on the way: (87|99) 12 home at about 18:09, (94|96) 6 at about 18:18, (95|102) 14 and (88|95) 9 at about 18:30, (99|99) 5 light cavalry at about 18:34, (86|97) 10 at about 18:45, (96|96) 9 at about 19:18.
+- Training 4 light cavalry, ready at 16:40. Total then: 27.
+- Queued Marketplace 2. It is ready at 16:31.
+- Change of plan: Marketplace 2 (187 / 158 / 117) before the fifth light cavalry. Reason: it is cheap, and joel is only 5 points in front of the owner.
+- Stock after orders: 684 lumber, 543 clay, 102 iron.
+- Completed raids: 150. Total loot: 40,026. Losses: 0. Troops: 117 spearmen, 4 swordsmen, 23 light cavalry.
+- Leaderboard (read before Marketplace 2 was ready):
+  - Owner: rank 6 of 11, 698 points (+11 since turn 48).
+  - Rank 5: joel, 703 points. Gap 5 (was 16).
+  - Leader: Ned Stark, 2,468 points (+27). Gap 1,770 (was 1,754).
+- Next visit: 17:38. About 23 spearmen and 11 light cavalry are home then.
+- Next plan: more light cavalry, then the first swordsmen.
+
 ## 2026-12-25 15:36, turn 48
 
 - No raid landed since turn 47.
@@ -898,17 +925,17 @@ Times are UTC. Swedish winter time is UTC + 1 hour.
 
 | Target | Last raid | Load | Losses |
 |---|---|---|---|
-| (92\|97) | 2026-12-25 16:20 | On the way (before: 210 of 210) | |
-| (94\|100) | 2026-12-25 15:17 | 154 of 210, empty, wait some hours | 0 |
+| (92\|97) | 2026-12-25 17:11 | On the way (before: 150 of 150) | |
+| (94\|100) | 2026-12-25 17:28 | On the way (before: 154 of 210) | |
 | (87\|99) | 2026-12-25 16:53 | On the way (before: 360 of 360) | |
 | (88\|95) | 2026-12-25 16:55 | On the way (before: 260 of 300) | |
 | (86\|97) | 2026-12-25 17:03 | On the way (before: 300 of 300) | |
-| (93\|101), 194 points, distance 2.8, id 34 | 2026-12-25 16:14 | On the way (before: 180 of 360, no troops) | |
+| (93\|101), 194 points, distance 2.8, id 34 | 2026-12-25 17:22 | On the way (before: 180 of 180, no troops) | |
 | (93\|96), 203 points, distance 3.6, id 36 | 2026-12-25 16:29 | On the way (before: 420 of 420, no troops) | |
 | (94\|96), 193 points, distance 4.2, id 12 | 2026-12-25 16:58 | On the way (before: 29 of 330, no troops) | |
 | (95\|102), 197 points, distance 5.0, id 33 | 2026-12-25 16:55 | On the way (before: 450 of 450, no troops) | |
-| (97\|96), 193 points, distance 6.7, id 8 | 2026-12-25 16:24 | On the way (before: 300 of 300, no troops) | |
+| (97\|96), 193 points, distance 6.7, id 8 | 2026-12-25 18:36 | On the way (before: 270 of 270, no troops) | |
 | (96\|96), 219 points, distance 5.8, id 2 | 2026-12-25 17:28 | On the way (before: 300 of 300, no troops) | |
-| (96\|102), distance 5.8, id 32 | 2026-12-25 16:26 | On the way (before: 300 of 300, no troops) | |
-| (96\|93), 179 points, distance 7.8, id 14 | 2026-12-25 15:43 | On the way (first raid) | |
+| (96\|102), distance 5.8, id 32 | 2026-12-25 17:33 | On the way (before: 300 of 300, no troops) | |
+| (96\|93), 179 points, distance 7.8, id 14 | 2026-12-25 17:55 | On the way (before: 225 of 225) | |
 | (99\|99), 189 points, distance 8.0, id 7 | 2026-12-25 17:05 | On the way (first raid) | |
