@@ -2,6 +2,34 @@
 
 Times are UTC. Swedish winter time is UTC + 1 hour.
 
+## 2026-12-26 09:44, turn 64
+
+- Eight raids landed, no losses: (95|102) 450 of 450, (88|95) 450 of 450, (96|96) 450 of 450, (96|91) 375 of 375, (86|97) 300 of 300, (92|97) 270 of 270, (93|101) 270 of 270, (94|100) 255 of 270. Sum: 2,820.
+- Loads of 450 were full on several targets, thus the next raids on them are larger (600).
+- All 50 spearmen at home were sent out:
+  - (93|96) 10, lands 10:53, home at about 12:02.
+  - (87|99) 20, lands 11:01, home at about 12:17.
+  - (94|96) 20, lands 11:05, home at about 12:26.
+- 28 of 29 light cavalry at home were sent out:
+  - (96|102) 8, lands 10:49, home at about 11:54.
+  - (97|96) 8, lands 10:59, home at about 12:14.
+  - (96|91) 6, lands 11:29, home at about 13:14.
+  - (101|101) 6, lands 11:38, home at about 13:31.
+- Raids on the way from turn 63, 5 light cavalry each: (96|93) home at 11:16, (99|99) at 11:20, (101|98) at 12:06, (101|103) at 12:21, (102|99) at 12:27.
+- Troops on the way home: (92|97) 9 at 09:48, (93|101) 9 at 10:11, (88|95) 15 at 10:12, (95|102) 6 light cavalry at 10:14, (94|100) 9 at 10:23, (86|97) 10 at 10:27, (96|91) 5 light cavalry at 10:32, (96|96) 15 at 10:44.
+- Queued Headquarters 14, ready at 09:57.
+- Training 7 light cavalry, ready at 10:05. Total then: 72.
+- Change of plan: continue with light cavalry above the goal of 40. Reason: almost all loads are full, thus more carry capacity gives more loot. Stop when loads drop.
+- Stock after orders: 110 lumber, 2,086 clay, 1,348 iron. Per hour: 1,181 / 1,181 / 1,181 until about 10:27, then less (bonus x1.5).
+- Completed raids: 273. Total loot: 72,257. Losses: 0. Troops: 117 spearmen, 100 swordsmen, 65 light cavalry.
+- Leaderboard (read before Headquarters 14 was ready):
+  - Owner: rank 5 of 11, 905 points (+26 since turn 63).
+  - Rank 6: joel, 814 points (+0). He is 91 points behind.
+  - Rank 4: Wayne De France, 1,228 points (+0). Gap 323 (was 349).
+  - Leader: Ned Stark, 2,730 points (+115). Gap 1,825 (was 1,736).
+- Next visit: 10:45. About 67 spearmen and 19 light cavalry are home then.
+- Next plan: Wall 16 (uses the clay surplus) or Stable 5, then light cavalry. Raid (92|97), (93|101), (94|100), (95|102), (88|95), (86|97) and (96|96).
+
 ## 2026-12-26 08:22, turn 63
 
 - Eight raids landed, no losses, all loads full: (87|99) 450, (94|96) 450, (96|102) 450, (97|96) 450, (96|93) 375, (101|101) 375, (93|96) 300, (99|99) 300. Sum: 3,150.
@@ -1317,22 +1345,22 @@ Times are UTC. Swedish winter time is UTC + 1 hour.
 
 | Target | Last raid | Load | Losses |
 |---|---|---|---|
-| (92\|97) | 2026-12-26 09:05 | On the way (before: 150 of 150) | |
-| (94\|100) | 2026-12-26 09:23 | On the way (before: 150 of 150) | |
-| (87\|99) | 2026-12-26 08:18 | 450 of 450 | 0 |
-| (88\|95) | 2026-12-26 08:37 | On the way (before: 300 of 300) | |
-| (86\|97) | 2026-12-26 08:44 | On the way (before: 245 of 300) | |
-| (93\|101), 199 points, distance 2.8, id 34 | 2026-12-26 09:17 | On the way (before: 150 of 150) | |
-| (93\|96), 206 points, distance 3.6, id 36 | 2026-12-26 08:10 | 300 of 300 | 0 |
-| (94\|96), 206 points, distance 4.2, id 12 | 2026-12-26 08:22 | 450 of 450 | 0 |
-| (95\|102), 197 points, distance 5.0, id 33 | 2026-12-26 09:18 | On the way (before: 375 of 375) | |
-| (97\|96), 203 points, distance 6.7, id 8 | 2026-12-26 08:16 | 450 of 450 | 0 |
-| (96\|96), 219 points, distance 5.8, id 2 | 2026-12-26 08:52 | On the way (before: 300 of 300) | |
-| (96\|102), distance 5.8, id 32 | 2026-12-26 08:07 | 450 of 450 | 0 |
+| (92\|97) | 2026-12-26 09:05 | 270 of 270 | 0 |
+| (94\|100) | 2026-12-26 09:23 | 255 of 270 | 0 |
+| (87\|99) | 2026-12-26 11:01 | On the way (before: 450 of 450) | |
+| (88\|95) | 2026-12-26 08:37 | 450 of 450 | 0 |
+| (86\|97) | 2026-12-26 08:44 | 300 of 300 | 0 |
+| (93\|101), 199 points, distance 2.8, id 34 | 2026-12-26 09:17 | 270 of 270 | 0 |
+| (93\|96), 206 points, distance 3.6, id 36 | 2026-12-26 10:53 | On the way (before: 300 of 300) | |
+| (94\|96), 206 points, distance 4.2, id 12 | 2026-12-26 11:05 | On the way (before: 450 of 450) | |
+| (95\|102), 197 points, distance 5.0, id 33 | 2026-12-26 09:18 | 450 of 450 | 0 |
+| (97\|96), 203 points, distance 6.7, id 8 | 2026-12-26 10:59 | On the way (before: 450 of 450) | |
+| (96\|96), 219 points, distance 5.8, id 2 | 2026-12-26 08:52 | 450 of 450 | 0 |
+| (96\|102), distance 5.8, id 32 | 2026-12-26 10:49 | On the way (before: 450 of 450) | |
 | (96\|93), 179 points, distance 7.8, id 14 | 2026-12-26 09:49 | On the way (before: 375 of 375) | |
 | (99\|99), 195 points, distance 8.0, id 7 | 2026-12-26 09:51 | On the way (before: 300 of 300) | |
-| (96\|91), 193 points, distance 9.4, id 10 | 2026-12-26 08:47 | On the way (before: 375 of 375) | |
+| (96\|91), 193 points, distance 9.4, id 10 | 2026-12-26 11:29 | On the way (before: 375 of 375) | |
 | (101\|98), 195 points, distance 10.0, id 11 | 2026-12-26 10:14 | On the way (before: 160 of 375) | |
 | (101\|103), 161 points, distance 10.8, id 3 | 2026-12-26 10:22 | On the way (before: 375 of 375) | |
-| (101\|101), 165 points, distance 10.2, id 6 | 2026-12-26 07:39 | 375 of 375 | 0 |
+| (101\|101), 165 points, distance 10.2, id 6 | 2026-12-26 11:38 | On the way (before: 375 of 375) | |
 | (102\|99), 205 points, distance 11.0, id 35 | 2026-12-26 10:25 | On the way (before: 375 of 375) | |
