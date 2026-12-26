@@ -2,6 +2,38 @@
 
 Times are UTC. Swedish winter time is UTC + 1 hour.
 
+## 2026-12-26 12:28, turn 66
+
+- Fourteen raids landed, no losses: (87|99) 600 of 600, (97|96) 468 of 600, (86|97) 450 of 450, (96|93) 450 of 450, (96|91) 450 of 450, (101|101) 450 of 450, (95|102) 431 of 450, (92|97) 300 of 300, (94|100) 300 of 300, (93|96) 300 of 300, (88|95) 244 of 540, (96|102) 210 of 600, (93|101) 182 of 300, (94|96) 12 of 600. Sum: 4,847.
+- Empty now: (94|96), (96|102), (93|101), (88|95), (97|96) and (95|102).
+- 60 of 61 spearmen at home were sent out:
+  - (92|97) 10, lands 13:11, home at about 13:54.
+  - (94|100) 10, lands 13:29, home at about 14:29.
+  - (93|96) 10, lands 13:37, home at about 14:46.
+  - (87|99) 20, lands 13:44, home at about 15:01.
+  - (94|96) 10, lands 13:50, home at about 15:11.
+- 48 of 49 light cavalry at home were sent out:
+  - (97|96) 6, lands 13:43, home at about 14:58.
+  - (99|99) 8, lands 13:57, home at about 15:26.
+  - (96|91) 6, lands 14:14, home at about 15:58.
+  - (101|98) 8, lands 14:20, home at about 16:12.
+  - (101|101) 6, lands 14:22, home at about 16:15.
+  - (101|103) 6, lands 14:28, home at about 16:28.
+  - (102|99) 8, lands 14:31, home at about 16:33.
+- Raid on the way from turn 65: (96|96) 18 home at 14:27.
+- Troops on the way home: (93|101) 10 at 12:33, (95|102) 6 light cavalry at 12:37, (86|97) 6 light cavalry at 12:45, (94|100) 10 at 12:46, (96|91) 6 light cavalry at 13:14, (101|101) 6 light cavalry at 13:31, (96|93) 6 light cavalry at 13:39, (88|95) 18 at 13:56.
+- Queued Lumber Mill 16 (ready at 12:42) and Wall 16 (ready at 13:36).
+- Change of plan: stop the training of raiders (79 light cavalry, 117 spearmen). Reason: 7 of 14 loads were not full, thus the near rebels do not give more. Resources go to buildings now. Lumber Mill 16 is first because lumber is the bottleneck.
+- Stock after orders: 65 lumber, 577 clay, 2,439 iron. Per hour: 886 / 886 / 886, more lumber after 12:42.
+- Completed raids: 292. Total loot: 78,893. Losses: 0. Troops: 117 spearmen, 100 swordsmen, 79 light cavalry.
+- Leaderboard (read before Lumber Mill 16 and Wall 16 were ready):
+  - Owner: rank 5 of 12, 943 points (+18 since turn 65). New player: Rollo, 77 points.
+  - Rank 6: joel, 873 points (+59). He is 70 points behind.
+  - Rank 4: Wayne De France, 1,228 points (+0). Gap 285 (was 303).
+  - Leader: Ned Stark, 2,730 points (+0). Gap 1,787 (was 1,805).
+- Next visit: 13:40. About 21 spearmen and 31 light cavalry are home then.
+- Next plan: Headquarters 15 (2,382 / 2,096 / 1,525). Raid (95|102), (86|97), (96|102), (93|101) and (96|93). Look for new rebel targets farther away for the light cavalry.
+
 ## 2026-12-26 10:45, turn 65
 
 - Five raids landed, no losses: (96|93) 375 of 375, (99|99) 375 of 375, (101|98) 375 of 375, (102|99) 375 of 375, (101|103) 289 of 375. Sum: 1,789.
@@ -1374,22 +1406,22 @@ Times are UTC. Swedish winter time is UTC + 1 hour.
 
 | Target | Last raid | Load | Losses |
 |---|---|---|---|
-| (92\|97) | 2026-12-26 11:28 | On the way (before: 270 of 270) | |
-| (94\|100) | 2026-12-26 11:46 | On the way (before: 255 of 270) | |
-| (87\|99) | 2026-12-26 11:01 | On the way (before: 450 of 450) | |
-| (88\|95) | 2026-12-26 12:21 | On the way (before: 450 of 450) | |
-| (86\|97) | 2026-12-26 11:45 | On the way (before: 300 of 300) | |
-| (93\|101), 199 points, distance 2.8, id 34 | 2026-12-26 11:39 | On the way (before: 270 of 270) | |
-| (93\|96), 206 points, distance 3.6, id 36 | 2026-12-26 10:53 | On the way (before: 300 of 300) | |
-| (94\|96), 206 points, distance 4.2, id 12 | 2026-12-26 11:05 | On the way (before: 450 of 450) | |
-| (95\|102), 197 points, distance 5.0, id 33 | 2026-12-26 11:41 | On the way (before: 450 of 450) | |
-| (97\|96), 203 points, distance 6.7, id 8 | 2026-12-26 10:59 | On the way (before: 450 of 450) | |
+| (92\|97) | 2026-12-26 13:11 | On the way (before: 300 of 300) | |
+| (94\|100) | 2026-12-26 13:29 | On the way (before: 300 of 300) | |
+| (87\|99) | 2026-12-26 13:44 | On the way (before: 600 of 600) | |
+| (88\|95) | 2026-12-26 12:21 | 244 of 540, empty, wait some hours | 0 |
+| (86\|97) | 2026-12-26 11:45 | 450 of 450 | 0 |
+| (93\|101), 199 points, distance 2.8, id 34 | 2026-12-26 11:39 | 182 of 300, empty, wait some hours | 0 |
+| (93\|96), 206 points, distance 3.6, id 36 | 2026-12-26 13:37 | On the way (before: 300 of 300) | |
+| (94\|96), 206 points, distance 4.2, id 12 | 2026-12-26 13:50 | On the way (before: 12 of 600) | |
+| (95\|102), 197 points, distance 5.0, id 33 | 2026-12-26 11:41 | 431 of 450, empty, wait some hours | 0 |
+| (97\|96), 203 points, distance 6.7, id 8 | 2026-12-26 13:43 | On the way (before: 468 of 600) | |
 | (96\|96), 219 points, distance 5.8, id 2 | 2026-12-26 12:37 | On the way (before: 450 of 450) | |
-| (96\|102), distance 5.8, id 32 | 2026-12-26 10:49 | On the way (before: 450 of 450) | |
-| (96\|93), 179 points, distance 7.8, id 14 | 2026-12-26 12:12 | On the way (before: 375 of 375) | |
-| (99\|99), 195 points, distance 8.0, id 7 | 2026-12-26 09:51 | 375 of 375 | 0 |
-| (96\|91), 193 points, distance 9.4, id 10 | 2026-12-26 11:29 | On the way (before: 375 of 375) | |
-| (101\|98), 195 points, distance 10.0, id 11 | 2026-12-26 10:14 | 375 of 375 | 0 |
-| (101\|103), 161 points, distance 10.8, id 3 | 2026-12-26 10:22 | 289 of 375, empty, wait some hours | 0 |
-| (101\|101), 165 points, distance 10.2, id 6 | 2026-12-26 11:38 | On the way (before: 375 of 375) | |
-| (102\|99), 205 points, distance 11.0, id 35 | 2026-12-26 10:25 | 375 of 375 | 0 |
+| (96\|102), distance 5.8, id 32 | 2026-12-26 10:49 | 210 of 600, empty, wait some hours | 0 |
+| (96\|93), 179 points, distance 7.8, id 14 | 2026-12-26 12:12 | 450 of 450 | 0 |
+| (99\|99), 195 points, distance 8.0, id 7 | 2026-12-26 13:57 | On the way (before: 375 of 375) | |
+| (96\|91), 193 points, distance 9.4, id 10 | 2026-12-26 14:14 | On the way (before: 450 of 450) | |
+| (101\|98), 195 points, distance 10.0, id 11 | 2026-12-26 14:20 | On the way (before: 375 of 375) | |
+| (101\|103), 161 points, distance 10.8, id 3 | 2026-12-26 14:28 | On the way (before: 289 of 375) | |
+| (101\|101), 165 points, distance 10.2, id 6 | 2026-12-26 14:22 | On the way (before: 450 of 450) | |
+| (102\|99), 205 points, distance 11.0, id 35 | 2026-12-26 14:31 | On the way (before: 375 of 375) | |
