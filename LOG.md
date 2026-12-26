@@ -2,6 +2,33 @@
 
 Times are UTC. Swedish winter time is UTC + 1 hour.
 
+## 2026-12-26 13:40, turn 67
+
+- Four raids landed, no losses: (94|100) 300 of 300, (93|96) 300 of 300, (96|96) 135 of 540, (92|97) 98 of 300. Sum: 833.
+- (96|96) and (92|97) are empty now.
+- 20 of 21 spearmen at home were sent out:
+  - (93|101) 10, lands 14:34, home at about 15:28.
+  - (88|95) 10, lands 15:16, home at about 16:51.
+- All 31 light cavalry at home were sent out:
+  - (95|102) 6, lands 14:36, home at about 15:32.
+  - (86|97) 6, lands 14:40, home at about 15:40.
+  - (96|102) 6, lands 14:45, home at about 15:50.
+  - (96|93) 6, lands 15:07, home at about 16:34.
+  - (102|92) 7, lands 16:06, home at about 18:31. New rebel target: id 18, 179 points, distance 13.0.
+- Raids on the way from turn 66: (97|96) 6 light cavalry home at 14:58, (87|99) 20 at 15:01, (94|96) 10 at 15:11, (99|99) 8 light cavalry at 15:26, (96|91) 6 light cavalry at 15:58, (101|98) 8 light cavalry at 16:12, (101|101) 6 light cavalry at 16:15, (101|103) 6 light cavalry at 16:28, (102|99) 8 light cavalry at 16:33.
+- Troops on the way home: (92|97) 10 at 13:54, (88|95) 18 at 13:56, (96|96) 18 at 14:28, (94|100) 10 at 14:29, (93|96) 10 at 14:46.
+- Queued Lumber Mill 17, ready at 13:58.
+- Change of plan: Lumber Mill 17 came before Headquarters 15. Reason: lumber was not sufficient for Headquarters 15 (2,382), and lumber is the bottleneck.
+- Stock after orders: about 600 lumber, 585 clay, 2,450 iron. Per hour: 997 / 886 / 886, more lumber after 13:58.
+- Completed raids: 296. Total loot: 79,726. Losses: 0. Troops: 117 spearmen, 100 swordsmen, 79 light cavalry.
+- Leaderboard (read before Lumber Mill 17 was ready):
+  - Owner: rank 5 of 13, 981 points (+38 since turn 66). New player: Ramen, 83 points.
+  - Rank 6: joel, 911 points (+38). He is 70 points behind.
+  - Rank 4: Wayne De France, 1,228 points (+0). Gap 247 (was 285).
+  - Leader: Ned Stark, 2,730 points (+0). Gap 1,749 (was 1,787).
+- Next visit: 15:02. About 87 spearmen and 6 light cavalry are home then.
+- Next plan: Headquarters 15. Raid (94|100), (93|96), (87|99), (92|97) and (96|96).
+
 ## 2026-12-26 12:28, turn 66
 
 - Fourteen raids landed, no losses: (87|99) 600 of 600, (97|96) 468 of 600, (86|97) 450 of 450, (96|93) 450 of 450, (96|91) 450 of 450, (101|101) 450 of 450, (95|102) 431 of 450, (92|97) 300 of 300, (94|100) 300 of 300, (93|96) 300 of 300, (88|95) 244 of 540, (96|102) 210 of 600, (93|101) 182 of 300, (94|96) 12 of 600. Sum: 4,847.
@@ -1406,22 +1433,23 @@ Times are UTC. Swedish winter time is UTC + 1 hour.
 
 | Target | Last raid | Load | Losses |
 |---|---|---|---|
-| (92\|97) | 2026-12-26 13:11 | On the way (before: 300 of 300) | |
-| (94\|100) | 2026-12-26 13:29 | On the way (before: 300 of 300) | |
+| (92\|97) | 2026-12-26 13:11 | 98 of 300, empty, wait some hours | 0 |
+| (94\|100) | 2026-12-26 13:29 | 300 of 300 | 0 |
 | (87\|99) | 2026-12-26 13:44 | On the way (before: 600 of 600) | |
-| (88\|95) | 2026-12-26 12:21 | 244 of 540, empty, wait some hours | 0 |
-| (86\|97) | 2026-12-26 11:45 | 450 of 450 | 0 |
-| (93\|101), 199 points, distance 2.8, id 34 | 2026-12-26 11:39 | 182 of 300, empty, wait some hours | 0 |
-| (93\|96), 206 points, distance 3.6, id 36 | 2026-12-26 13:37 | On the way (before: 300 of 300) | |
+| (88\|95) | 2026-12-26 15:16 | On the way (before: 244 of 540) | |
+| (86\|97) | 2026-12-26 14:40 | On the way (before: 450 of 450) | |
+| (93\|101), 199 points, distance 2.8, id 34 | 2026-12-26 14:34 | On the way (before: 182 of 300) | |
+| (93\|96), 206 points, distance 3.6, id 36 | 2026-12-26 13:37 | 300 of 300 | 0 |
 | (94\|96), 206 points, distance 4.2, id 12 | 2026-12-26 13:50 | On the way (before: 12 of 600) | |
-| (95\|102), 197 points, distance 5.0, id 33 | 2026-12-26 11:41 | 431 of 450, empty, wait some hours | 0 |
+| (95\|102), 197 points, distance 5.0, id 33 | 2026-12-26 14:36 | On the way (before: 431 of 450) | |
 | (97\|96), 203 points, distance 6.7, id 8 | 2026-12-26 13:43 | On the way (before: 468 of 600) | |
-| (96\|96), 219 points, distance 5.8, id 2 | 2026-12-26 12:37 | On the way (before: 450 of 450) | |
-| (96\|102), distance 5.8, id 32 | 2026-12-26 10:49 | 210 of 600, empty, wait some hours | 0 |
-| (96\|93), 179 points, distance 7.8, id 14 | 2026-12-26 12:12 | 450 of 450 | 0 |
+| (96\|96), 219 points, distance 5.8, id 2 | 2026-12-26 12:37 | 135 of 540, empty, wait some hours | 0 |
+| (96\|102), distance 5.8, id 32 | 2026-12-26 14:45 | On the way (before: 210 of 600) | |
+| (96\|93), 179 points, distance 7.8, id 14 | 2026-12-26 15:07 | On the way (before: 450 of 450) | |
 | (99\|99), 195 points, distance 8.0, id 7 | 2026-12-26 13:57 | On the way (before: 375 of 375) | |
 | (96\|91), 193 points, distance 9.4, id 10 | 2026-12-26 14:14 | On the way (before: 450 of 450) | |
 | (101\|98), 195 points, distance 10.0, id 11 | 2026-12-26 14:20 | On the way (before: 375 of 375) | |
 | (101\|103), 161 points, distance 10.8, id 3 | 2026-12-26 14:28 | On the way (before: 289 of 375) | |
 | (101\|101), 165 points, distance 10.2, id 6 | 2026-12-26 14:22 | On the way (before: 450 of 450) | |
 | (102\|99), 205 points, distance 11.0, id 35 | 2026-12-26 14:31 | On the way (before: 375 of 375) | |
+| (102\|92), 179 points, distance 13.0, id 18 | 2026-12-26 16:06 | On the way (first raid) | |
