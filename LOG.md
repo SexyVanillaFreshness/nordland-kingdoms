@@ -23,7 +23,7 @@ Times are UTC. Swedish winter time is UTC + 1 hour.
 - Raid on the way from turn 65: (96|96) 18 home at 14:27.
 - Troops on the way home: (93|101) 10 at 12:33, (95|102) 6 light cavalry at 12:37, (86|97) 6 light cavalry at 12:45, (94|100) 10 at 12:46, (96|91) 6 light cavalry at 13:14, (101|101) 6 light cavalry at 13:31, (96|93) 6 light cavalry at 13:39, (88|95) 18 at 13:56.
 - Queued Lumber Mill 16 (ready at 12:42) and Wall 16 (ready at 13:36).
-- Change of plan: stop the training of raiders (79 light cavalry, 117 spearmen). Reason: 7 of 14 loads were not full, thus the near rebels do not give more. Resources go to buildings now. Lumber Mill 16 is first because lumber is the bottleneck.
+- Change of plan: stop the training of raiders (79 light cavalry, 117 spearmen). Reason: 6 of 14 loads were not full, thus the near rebels do not give more. Resources go to buildings now. Lumber Mill 16 is first because lumber is the bottleneck.
 - Stock after orders: 65 lumber, 577 clay, 2,439 iron. Per hour: 886 / 886 / 886, more lumber after 12:42.
 - Completed raids: 292. Total loot: 78,893. Losses: 0. Troops: 117 spearmen, 100 swordsmen, 79 light cavalry.
 - Leaderboard (read before Lumber Mill 16 and Wall 16 were ready):
